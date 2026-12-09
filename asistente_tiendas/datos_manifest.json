@@ -1,0 +1,59 @@
+{
+  "archivos": {
+    "catalogo_productos.csv": {
+      "carpeta": "datos",
+      "sha256": "7f54859b203463ab9135a87471ec2f9c768d0ebe75061a2346f642927cfb1901",
+      "bytes": 12143,
+      "filas": 121
+    },
+    "diccionario_datos.md": {
+      "carpeta": "datos",
+      "sha256": "7f085294635475cbb49285bf7ae1e73c8b07c44ec96859dc47d64d3ece7b1d79",
+      "bytes": 5337
+    },
+    "inventario.csv": {
+      "carpeta": "datos",
+      "sha256": "c9115a9171db1cfc3b378f227935f62749ca3f0cfbac8dfb60eb2d3802a2e295",
+      "bytes": 16698,
+      "filas": 480
+    },
+    "tickets_mesa_servicio.csv": {
+      "carpeta": "datos",
+      "sha256": "37030b40c8022c68337b6bbf4e0255b282263c0e86bf0c96e2163a3093983f43",
+      "bytes": 52715,
+      "filas": 285
+    },
+    "tiendas.csv": {
+      "carpeta": "datos",
+      "sha256": "3530feabb5e6325b110ead9549654da061bc38a25ac7f6641ead86c7ea985c41",
+      "bytes": 354,
+      "filas": 4
+    },
+    "ventas.csv": {
+      "carpeta": "datos",
+      "sha256": "dcc7f4f2589fdadd39f2d7755c31d5125b5b0850ef08ea04f5d41139e897edbc",
+      "bytes": 1833102,
+      "filas": 41859
+    },
+    "faq_gerentes_de_tienda.pdf": {
+      "carpeta": "politicas",
+      "sha256": "661a87655818e7051274521f018109fcb95e0c59a1479994a3cd4dd6758b84ea",
+      "bytes": 21127
+    },
+    "manual_apertura_y_cierre_tienda.pdf": {
+      "carpeta": "politicas",
+      "sha256": "254a0011cec646a0ec40afcc9fdeb984bb8e830b7c1f2abbb720259db387e77a",
+      "bytes": 23138
+    },
+    "politica_mermas_y_caducidad.pdf": {
+      "carpeta": "politicas",
+      "sha256": "80f35a65d428d1d85b455787f7deb30393589886ca839d7fcbb3abb49edb3789",
+      "bytes": 21174
+    },
+    "procedimiento_devoluciones.pdf": {
+      "carpeta": "politicas",
+      "sha256": "61babd8627fcbc664ab4dd2ab0ea928982be34c2081fabee60a115309225c0da",
+      "bytes": 19393
+    }
+  }
+}

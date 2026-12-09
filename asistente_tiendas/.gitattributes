@@ -1,0 +1,7 @@
+# Los datos y políticas se verifican por SHA-256: git no debe convertir saltos de línea.
+datos/** -text
+politicas/** -text
+*.pdf binary
+*.csv -text
+datos_manifest.json -text
+politicas_index.json -text

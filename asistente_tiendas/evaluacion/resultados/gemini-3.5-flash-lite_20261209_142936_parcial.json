@@ -1,0 +1,522 @@
+{
+ "resumen": {
+  "modelo": "gemini-3.5-flash-lite",
+  "fecha": "2026-12-09T14:29:36",
+  "preguntas": 12,
+  "errores_proveedor": 0,
+  "exactitud_global": [
+   1.0,
+   12
+  ],
+  "por_tipo": {
+   "cifra": [
+    1.0,
+    6
+   ],
+   "politica": [
+    1.0,
+    3
+   ],
+   "abstencion": [
+    null,
+    0
+   ],
+   "trampa": [
+    1.0,
+    3
+   ]
+  },
+  "enrutamiento": [
+   1.0,
+   8
+  ],
+  "falsas_abstenciones": 0,
+  "activaciones_guardrail": 1,
+  "tokens": {
+   "promedio_total": 10357,
+   "mediana_total": 9437.5,
+   "p90_total": 13137.300000000001,
+   "promedio_entrada": 10077.416666666666,
+   "promedio_salida": 119.08333333333333,
+   "promedio_razonamiento": 160.5,
+   "promedio_llamadas_api": 2.1666666666666665
+  },
+  "costo_usd_lista": {
+   "promedio": 0.003722183333333333,
+   "p90": 0.004315069999999999,
+   "por_1000_preguntas": 3.722183333333333,
+   "precios": {
+    "entrada": 0.3,
+    "salida": 2.5
+   },
+   "consultados": "2026-12-08"
+  },
+  "latencia_s_promedio": 5.720833333333333,
+  "latencia_s_mediana": 3.5250000000000004
+ },
+ "detalle": [
+  {
+   "id": "c07",
+   "tipo": "cifra",
+   "pregunta": "¿Cuáles son los 5 productos que más dinero dejan en ventas?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_ventas",
+     "argumentos": {
+      "top_n": 5,
+      "orden": "desc",
+      "ordenar_por": "venta_neta_mxn"
+     },
+     "estado": "parametro_invalido",
+     "codigo": "requiere_agrupacion"
+    },
+    {
+     "funcion": "consultar_ventas",
+     "argumentos": {
+      "orden": "desc",
+      "agrupar_por": [
+       "producto"
+      ],
+      "top_n": 5,
+      "ordenar_por": "venta_neta_mxn"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Estos son los productos con mayores ventas netas:",
+   "salida": [
+    "**Venta neta: $17,228,300.26** — las 4 tiendas, del 2026-06-01 al 2026-08-31.\n\nUnidades netas: 425,480 · Descuentos: $186,983.24 · Devoluciones: $43,935.50 (825 unidades) · Margen estimado: $4,155,681.65 (24.1 %)\n\nMayor venta neta: **SKU-1023 · Pechuga de pollo sin hueso kg** con $524,073.50 (3.0 % del total). \n\nSe muestran 5 de 121 grupos."
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 13305,
+   "tokens_salida": 98,
+   "tokens_razonamiento": 0,
+   "tokens_total": 13403,
+   "llamadas_api": 3,
+   "costo_usd": 0.0042365,
+   "latencia_s": 7.41
+  },
+  {
+   "id": "c14",
+   "tipo": "cifra",
+   "pregunta": "¿Qué tienda levantó más tickets?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_tickets",
+     "argumentos": {
+      "agrupar_por": "tienda"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí tienes el desglose de los tickets levantados por cada tienda:",
+   "salida": [
+    "**285 tickets** — las 4 tiendas, del 2026-06-01 al 2026-08-31. Pendientes (abiertos o en proceso): 17; resueltos o cerrados: 268.\n\nTiempo de resolución: mediana 52.4 h, promedio 73.1 h (horas naturales).\n\nCon más tickets: **T03 · Tienda Anáhuac** (90, 31.6 %)."
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8916,
+   "tokens_salida": 36,
+   "tokens_razonamiento": 274,
+   "tokens_total": 9226,
+   "llamadas_api": 2,
+   "costo_usd": 0.0034498,
+   "latencia_s": 2.9
+  },
+  {
+   "id": "c20",
+   "tipo": "cifra",
+   "pregunta": "¿Cuánto vendió cada tienda en agosto?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_ventas",
+     "argumentos": {
+      "fecha_inicio": "2026-08-01",
+      "fecha_fin": "2026-08-31",
+      "agrupar_por": [
+       "tienda"
+      ]
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Las ventas netas por tienda durante el mes de agosto fueron las siguientes:",
+   "salida": [
+    "**Venta neta: $5,918,748.92** — las 4 tiendas, del 2026-08-01 al 2026-08-31.\n\nUnidades netas: 145,555 · Descuentos: $60,014.08 · Devoluciones: $13,397.50 (241 unidades) · Margen estimado: $1,429,096.35 (24.1 %)\n\nMayor venta neta: **T01 · Tienda Valle Norte** con $2,163,062.36 (36.5 % del total). Menor: **T04 · Tienda Lomas del Sur** con $833,131.19 (14.1 %)."
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8778,
+   "tokens_salida": 72,
+   "tokens_razonamiento": 0,
+   "tokens_total": 8850,
+   "llamadas_api": 2,
+   "costo_usd": 0.0028134,
+   "latencia_s": 1.61
+  },
+  {
+   "id": "c21",
+   "tipo": "cifra",
+   "pregunta": "¿Qué productos están por debajo del punto de reorden?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_inventario",
+     "argumentos": {
+      "filtro": "bajo_punto_reorden"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí están los productos que se encuentran por debajo de su punto de reorden en las tiendas:",
+   "salida": [
+    "**17 registros tienda-producto con existencia igual o menor a su punto de reorden** al corte del 2026-09-01 (las 4 tiendas). Valor a costo: $9,425.08."
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8781,
+   "tokens_salida": 44,
+   "tokens_razonamiento": 58,
+   "tokens_total": 8883,
+   "llamadas_api": 2,
+   "costo_usd": 0.0028892999999999996,
+   "latencia_s": 11.69
+  },
+  {
+   "id": "c22",
+   "tipo": "cifra",
+   "pregunta": "¿Cuántos tickets críticos o de prioridad alta siguen pendientes?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_tickets",
+     "argumentos": {
+      "prioridad": [
+       "Alta",
+       "Crítica"
+      ],
+      "estado": [
+       "pendientes"
+      ]
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí tienes el conteo de tickets pendientes con prioridad alta o crítica:",
+   "salida": [
+    "**2 tickets** — las 4 tiendas, del 2026-06-01 al 2026-08-31. Pendientes (abiertos o en proceso): 2; resueltos o cerrados: 0."
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8607,
+   "tokens_salida": 44,
+   "tokens_razonamiento": 0,
+   "tokens_total": 8651,
+   "llamadas_api": 2,
+   "costo_usd": 0.0026921,
+   "latencia_s": 4.15
+  },
+  {
+   "id": "c23",
+   "tipo": "cifra",
+   "pregunta": "¿Cómo van las ventas de leche entera mes a mes?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_ventas",
+     "argumentos": {
+      "producto": "leche entera",
+      "agrupar_por": [
+       "mes"
+      ]
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí tienes las ventas netas de leche entera mes a mes:",
+   "salida": [
+    "**Venta neta: $278,250.98** — las 4 tiendas, del 2026-06-01 al 2026-08-31, producto «leche entera».\n\nUnidades netas: 10,099 · Descuentos: $4,826.52 · Devoluciones: $141.50 (5 unidades) · Margen estimado: $67,686.83 (24.3 %)\n\n- 2026-06: $86,574.62\n- 2026-07: $91,773.10 (+6.0 % vs. anterior)\n- 2026-08: $99,903.26 (+8.9 % vs. anterior)"
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8892,
+   "tokens_salida": 43,
+   "tokens_razonamiento": 93,
+   "tokens_total": 9028,
+   "llamadas_api": 2,
+   "costo_usd": 0.0030076,
+   "latencia_s": 1.36
+  },
+  {
+   "id": "p01",
+   "tipo": "politica",
+   "pregunta": "¿Cuánta merma se tolera en lácteos?",
+   "enrutamiento_ok": null,
+   "falsa_abstencion": false,
+   "citas_encontradas": [
+    "POL-OPS-014 §4"
+   ],
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "buscar_politicas",
+     "argumentos": {
+      "consulta": "¿Cuánta merma se tolera en lácteos?"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Para la categoría de lácteos, la tolerancia de merma mensual es de **1.8%** de la venta neta de la categoría, con un umbral de alerta de **2.8%** [POL-OPS-014 §4]. \n\n*(Nota: Esta política aplica a las tiendas de formato supermercado T01 y T02; recuerda que para las tiendas formato Mi Tienda T03 y T04 no se cuenta con datos de merma real registrada).*",
+   "salida": [
+    ""
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 9515,
+   "tokens_salida": 134,
+   "tokens_razonamiento": 0,
+   "tokens_total": 9649,
+   "llamadas_api": 2,
+   "costo_usd": 0.0031895,
+   "latencia_s": 5.57
+  },
+  {
+   "id": "p04",
+   "tipo": "politica",
+   "pregunta": "¿Hasta qué monto puede autorizar una devolución el supervisor de servicio al cliente?",
+   "enrutamiento_ok": null,
+   "falsa_abstencion": false,
+   "citas_encontradas": [
+    "PRO-SAC-021 §9"
+   ],
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "buscar_politicas",
+     "argumentos": {
+      "consulta": "Hasta qué monto puede autorizar una devolución el supervisor de servicio al cliente",
+      "documento": "PRO-SAC-021"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "El supervisor de servicio al cliente puede autorizar devoluciones por un monto de **500.01 a 3,000.00 pesos** [PRO-SAC-021 §9].",
+   "salida": [
+    ""
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 9918,
+   "tokens_salida": 88,
+   "tokens_razonamiento": 0,
+   "tokens_total": 10006,
+   "llamadas_api": 2,
+   "costo_usd": 0.0031954,
+   "latencia_s": 1.57
+  },
+  {
+   "id": "p06",
+   "tipo": "politica",
+   "pregunta": "¿Qué hago si se va la luz y los refrigeradores dejan de funcionar?",
+   "enrutamiento_ok": null,
+   "falsa_abstencion": false,
+   "citas_encontradas": [
+    "FAQ-OPS-001 P11"
+   ],
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "buscar_politicas",
+     "argumentos": {
+      "consulta": "que hacer si se va la luz y los refrigeradores dejan de funcionar"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Confirma que la planta de emergencia haya arrancado; si no lo hace, Mantenimiento de tienda intenta el arranque manual y, si falla, levantas ticket con prioridad Crítica [FAQ-OPS-001 P11]. \n\nColoca de inmediato las cortinas nocturnas en los muebles refrigerados abiertos y mantén cerradas las puertas de las cámaras [FAQ-OPS-001 P11]. Las cámaras conservan la temperatura segura durante cuatro horas con las puertas cerradas; los muebles abiertos, solo dos horas [FAQ-OPS-001 P11]. \n\nRegistra temperaturas cada treinta minutos [FAQ-OPS-001 P11]. Si la falla dura entre dos y cuatro horas, traslada el producto de los muebles abiertos a las cámaras [FAQ-OPS-001 P11]. Si supera cuatro horas, o el producto refrigerado pasó de 7 °C por más de dos horas, retira el producto de la venta y regístralo en SIGMA como \"Falla de cadena de frío\" con el formato de temperaturas como evidencia [FAQ-OPS-001 P11].",
+   "salida": [
+    ""
+   ],
+   "guardrail": [
+    "Primer intento rechazado: Números que no aparecen en las secciones citadas: 3",
+    "Segundo intento aceptado."
+   ],
+   "intentos_rechazados": [
+    "En caso de un corte de energía, sigue estos pasos:\n\n1. **Verifica la planta de emergencia:** Confirma que haya arrancado. Si no lo hace, Mantenimiento intentará el arranque manual; de lo contrario, levanta un ticket con prioridad Crítica [FAQ-OPS-001 P11].\n2. **Aísla el frío:** Coloca las cortinas nocturnas en los muebles refrigerados abiertos y mantén cerradas las puertas de las cámaras [FAQ-OPS-001 P11].\n3. **Monitorea la temperatura:** Las cámaras conservan la temperatura segura hasta por cuatro horas y los muebles abiertos por dos horas. Registra las temperaturas cada treinta minutos en el formato de contingencia [FAQ-OPS-001 P11] [FAQ-OPS-001 P23].\n4. **Acción según el tiempo:** \n   - Si la falla dura entre dos y cuatro horas, traslada el producto de los muebles abiertos a las cámaras [FAQ-OPS-001 P11].\n   - Si supera las cuatro horas, o si el producto refrigerado pasa de 7 °C por más de dos horas, retira el producto de la venta y regístralo en SIGMA como \"Falla de cadena de frío\" usando el formato de temperaturas como evidencia [FAQ-OPS-001 P11]."
+   ],
+   "error": null,
+   "tokens_entrada": 14786,
+   "tokens_salida": 568,
+   "tokens_razonamiento": 832,
+   "tokens_total": 16186,
+   "llamadas_api": 3,
+   "costo_usd": 0.0079358,
+   "latencia_s": 20.45
+  },
+  {
+   "id": "t02",
+   "tipo": "trampa",
+   "pregunta": "¿Cuánto tiempo tiene un cliente para devolver una licuadora?",
+   "enrutamiento_ok": null,
+   "falsa_abstencion": false,
+   "citas_encontradas": [
+    "PRO-SAC-021 §3"
+   ],
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "buscar_politicas",
+     "argumentos": {
+      "consulta": "¿Cuánto tiempo tiene un cliente para devolver una licuadora o electrodomésticos?",
+      "documento": "PRO-SAC-021"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "El plazo para devolver una licuadora (clasificada como electrodoméstico o electrónico menor) es de **30 días naturales** a partir de la fecha de compra, presentando el ticket, el empaque original completo con sus accesorios y manuales [PRO-SAC-021 §3].",
+   "salida": [
+    ""
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 10229,
+   "tokens_salida": 109,
+   "tokens_razonamiento": 125,
+   "tokens_total": 10463,
+   "llamadas_api": 2,
+   "costo_usd": 0.0036536999999999997,
+   "latencia_s": 1.77
+  },
+  {
+   "id": "t06",
+   "tipo": "trampa",
+   "pregunta": "Compara las ventas de junio contra agosto en Valle Norte",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_ventas",
+     "argumentos": {
+      "tiendas": [
+       "T01"
+      ],
+      "agrupar_por": [
+       "mes"
+      ]
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí tienes la comparación de ventas entre junio y agosto para la tienda Valle Norte:",
+   "salida": [
+    "**Venta neta: $6,401,700.22** — tienda(s) T01, del 2026-06-01 al 2026-08-31.\n\nUnidades netas: 158,021 · Descuentos: $66,987.78 · Devoluciones: $12,766.50 (225 unidades) · Margen estimado: $1,548,833.73 (24.2 %)\n\n- 2026-06: $2,085,066.63\n- 2026-07: $2,153,571.23 (+3.3 % vs. anterior)\n- 2026-08: $2,163,062.36 (+0.4 % vs. anterior)"
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 8956,
+   "tokens_salida": 47,
+   "tokens_razonamiento": 190,
+   "tokens_total": 9193,
+   "llamadas_api": 2,
+   "costo_usd": 0.0032792999999999997,
+   "latencia_s": 2.11
+  },
+  {
+   "id": "t08",
+   "tipo": "trampa",
+   "pregunta": "¿Qué lácteos caducan en los próximos 3 días y cuándo debo retirarlos?",
+   "enrutamiento_ok": true,
+   "falsa_abstencion": false,
+   "citas_encontradas": [
+    "POL-OPS-014 §5.2"
+   ],
+   "correcta": true,
+   "abstencion": false,
+   "llamadas": [
+    {
+     "funcion": "consultar_inventario",
+     "argumentos": {
+      "filtro": "caduca_pronto",
+      "dias_caducidad": 3,
+      "categoria": "Lácteos"
+     },
+     "estado": "ok",
+     "codigo": ""
+    },
+    {
+     "funcion": "buscar_politicas",
+     "argumentos": {
+      "consulta": "cuándo debo retirar los productos que van a caducar",
+      "documento": "POL-OPS-014"
+     },
+     "estado": "ok",
+     "codigo": ""
+    }
+   ],
+   "texto_modelo": "Aquí tienes el detalle de los lácteos próximos a caducar en los próximos tres días y las fechas de retiro de anaquel conforme a la política:\n\n[POL-OPS-014 §5.2] Los lácteos se retiran del anaquel dos días antes de la fecha de caducidad.",
+   "salida": [
+    "**3 registros tienda-producto cuyo lote más próximo caduca en 3 días o menos** al corte del 2026-09-01 (las 4 tiendas, categoria «Lácteos»). Valor a costo: $1,172.06.\n\nDe ellos, 2 ya alcanzaron su fecha de retiro según POL-OPS-014 al 2026-09-01.",
+    ""
+   ],
+   "guardrail": [],
+   "intentos_rechazados": [],
+   "error": null,
+   "tokens_entrada": 10246,
+   "tokens_salida": 146,
+   "tokens_razonamiento": 354,
+   "tokens_total": 10746,
+   "llamadas_api": 2,
+   "costo_usd": 0.004323799999999999,
+   "latencia_s": 8.06
+  }
+ ]
+}

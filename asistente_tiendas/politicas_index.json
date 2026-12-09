@@ -1,0 +1,1452 @@
+{
+ "documentos": [
+  {
+   "archivo": "faq_gerentes_de_tienda.pdf",
+   "sha256": "661a87655818e7051274521f018109fcb95e0c59a1479994a3cd4dd6758b84ea",
+   "codigo": "FAQ-OPS-001",
+   "titulo": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "num_secciones": 27
+  },
+  {
+   "archivo": "manual_apertura_y_cierre_tienda.pdf",
+   "sha256": "254a0011cec646a0ec40afcc9fdeb984bb8e830b7c1f2abbb720259db387e77a",
+   "codigo": "MAN-OPS-007",
+   "titulo": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "num_secciones": 24
+  },
+  {
+   "archivo": "politica_mermas_y_caducidad.pdf",
+   "sha256": "80f35a65d428d1d85b455787f7deb30393589886ca839d7fcbb3abb49edb3789",
+   "codigo": "POL-OPS-014",
+   "titulo": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "num_secciones": 30
+  },
+  {
+   "archivo": "procedimiento_devoluciones.pdf",
+   "sha256": "61babd8627fcbc664ab4dd2ab0ea928982be34c2081fabee60a115309225c0da",
+   "codigo": "PRO-SAC-021",
+   "titulo": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "num_secciones": 27
+  }
+ ],
+ "secciones": [
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "1",
+   "titulo": "Presentación",
+   "titulo_padre": "",
+   "paginas": [
+    1
+   ],
+   "texto": "Este documento reúne las preguntas que con mayor frecuencia plantean los Gerentes y Subgerentes de\nTienda a la Gerencia Regional de Operaciones, a la Mesa de Servicio de TI y a las áreas corporativas de\napoyo. Las respuestas son orientaciones prácticas y resumidas; en caso de duda o de diferencia con un\ndocumento normativo, prevalece siempre la política o el procedimiento vigente al que se hace referencia.\nLas preguntas se agrupan en cinco bloques: operación diaria, mermas y perecederos, servicio al cliente,\ntecnología y mantenimiento, y personal."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P1",
+   "titulo": "¿A qué hora debo llegar a la tienda para la apertura?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    1
+   ],
+   "texto": "El Gerente en turno debe estar en la tienda noventa minutos antes de la hora de apertura al público, es\ndecir, a las 5:30 horas en una tienda con horario estándar de 7:00 a 22:00. En ese lapso se desactiva la\nalarma, se realiza el recorrido de seguridad, se verifican temperaturas, se arma el fondo fijo y se realiza la\nreunión de arranque. El detalle de cada actividad, su hora y su responsable está en el checklist de apertura\ndel Manual de apertura y cierre de tienda (MAN-OPS-007)."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P2",
+   "titulo": "¿Cuál es el horario de recepción de proveedores?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    1
+   ],
+   "texto": "La recepción de mercancía en andén se realiza de lunes a sábado de 6:00 a 13:00 horas. Fuera de ese\nhorario únicamente se recibe a proveedores con cita previamente autorizada por el Jefe de Recepción, por\nejemplo entregas nocturnas de pan o de lácteos en tiendas de alto volumen. Los domingos no se recibe\nmercancía, salvo autorización expresa de la Gerencia Regional en temporadas altas. Todo proveedor que\nllegue sin cita fuera de horario debe reprogramarse; no se le recibe \"por esta vez\"."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P3",
+   "titulo": "¿Cómo hago los cortes de caja y qué diferencias son aceptables?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    2
+   ],
+   "texto": "Cada cajero realiza su corte al terminar el turno desde la opción \"Corte de cajero\" de la terminal, y cuenta\nel efectivo en el área de conteo en presencia del Jefe de Cajas. Las diferencias hasta 20 pesos se\nconsideran tolerables; las de 20.01 a 200 pesos son menores y se comentan con el cajero; las de 200.01 a\n1,000 pesos son mayores y requieren acta administrativa; y las superiores a 1,000 pesos son críticas y se\nreportan de inmediato a Prevención de Pérdidas. Al final del día el Gerente en turno concilia el arqueo\nconsolidado contra el reporte de ventas y firma la bitácora."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P4",
+   "titulo": "¿Puedo usar el fondo fijo para pagar un gasto urgente de la tienda?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    2
+   ],
+   "texto": "No. El fondo fijo se destina exclusivamente a los cajones de cambio y a la reserva de morralla de la caja\nfuerte. Los gastos menores urgentes (por ejemplo, un plomero de emergencia o material de limpieza) se\ncubren con la caja chica administrativa, que es independiente y tiene su propio procedimiento de\ncomprobación. Usar el fondo fijo para gastos, préstamos o cambio a terceros es una falta al Reglamento\nInterior de Trabajo."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P5",
+   "titulo": "¿Qué debo registrar en la bitácora todos los días?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    2
+   ],
+   "texto": "Como mínimo: horas de desactivación y activación de la alarma, quiénes abrieron y cerraron, resultado del\narqueo consolidado, lecturas de temperatura de apertura y cierre, incidencias operativas y de seguridad\ncon hora y acción tomada, folios de tickets levantados a Mantenimiento y a Mesa de Servicio, visitas de\nautoridades o auditoría y observaciones generales. La bitácora se lleva en la aplicación \"Tienda al Día\" y\nse firma diariamente."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P6",
+   "titulo": "¿Cómo pido reposición urgente de un producto que se está agotando?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    2
+   ],
+   "texto": "Primero verifica en SIGMA que el inventario teórico coincida con el físico; con frecuencia el sistema no\ngenera pedido porque cree que hay existencia. Si el inventario está correcto y el producto de alta rotación\nse agotará antes del siguiente pedido programado, registra una solicitud de reabasto extraordinario en\nSIGMA, módulo \"Pedido urgente\", indicando el código del producto, la cantidad y el motivo (promoción,\nevento local, error de pedido). Las solicitudes capturadas antes de las 11:00 horas se surten desde el\ncentro de distribución regional al día siguiente hábil, sujeto a disponibilidad. Para productos de entrega\ndirecta del proveedor, contacta al Jefe de Recepción para que gestione la cita extraordinaria. Si el faltante\nes de un producto de folleto, notifica además a la Gerencia Regional para que evalúe una comunicación al\ncliente en tienda."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P7",
+   "titulo": "¿Qué hago si hay una remodelación u obra en mi tienda?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    2
+   ],
+   "texto": "Revisa el plan de afectación que la Gerencia de Proyectos debe enviarte con al menos quince días de\nanticipación. Calcula qué porcentaje del área de venta quedará inhabilitado: si la obra reduce el área de\nventa en más del 30 %, la tienda opera con horario reducido autorizado por la Gerencia Regional, colocas\naviso al público con cuarenta y ocho horas de anticipación y levantas un ticket a Mantenimiento con\nprioridad Alta indicando fechas, duración y áreas afectadas. Si la reducción es del 30 % o menos,\nmantienes el horario habitual y solo registras la obra en la bitácora. En cualquier caso, exige mamparas\nrígidas de piso a techo, programa los trabajos ruidosos fuera del horario de atención y no exhibas\nalimentos a menos de tres metros de la zona de obra."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P8",
+   "titulo": "¿Puedo cambiar el horario de la tienda por baja afluencia?",
+   "titulo_padre": "Operación diaria",
+   "paginas": [
+    3
+   ],
+   "texto": "No de manera unilateral. Cualquier cambio de horario, temporal o permanente, requiere autorización de la\nGerencia Regional y debe comunicarse al público con al menos cuarenta y ocho horas de anticipación. Las\núnicas excepciones son las condiciones de seguridad que impiden abrir (falta de agua, falla total de\nenergía sin generador, intrusión, fuga de gas o inundación), en las que debes notificar de inmediato a la\nGerencia Regional y colocar aviso en la puerta."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P9",
+   "titulo": "¿Cuánta merma es aceptable en mi tienda?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    3
+   ],
+   "texto": "No existe una cifra única para toda la tienda: la merma aceptable depende de la categoría de producto y se\nmide cada mes como porcentaje de la venta neta de esa categoría. Los valores oficiales, junto con los\numbrales de alerta y la frecuencia mínima de conteo, se encuentran en la tabla de tolerancias de merma\npor categoría de la Política de mermas y caducidad (POL-OPS-014). Consulta siempre esa tabla en la\nversión vigente del documento y no cifras de memoria ni de versiones anteriores; si tu tienda supera el\numbral de alerta en alguna categoría, tienes cinco días hábiles para presentar un plan de acción a la\nGerencia Regional."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P10",
+   "titulo": "¿Cuándo debo retirar del anaquel un producto próximo a caducar?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    3
+   ],
+   "texto": "La regla general para perecederos es retirar el producto un día antes de la fecha de caducidad impresa.\nPara lácteos la regla es más estricta: se retiran dos días antes. Antes de llegar a ese punto, el producto\nidentificado como próximo a vencer debe marcarse con etiqueta naranja y ubicarse en el módulo de \"Última\noportunidad\" con la rebaja escalonada que corresponda a los días restantes, conforme a la Política de\nmermas y caducidad (POL-OPS-014). Todo producto retirado se registra en SIGMA con la causa\n\"Caducidad\" el mismo día."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P11",
+   "titulo": "¿Qué hago si se va la luz y los refrigeradores dejan de funcionar?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    3
+   ],
+   "texto": "Confirma que la planta de emergencia haya arrancado; si no lo hace, Mantenimiento de tienda intenta el\narranque manual y, si falla, levantas ticket con prioridad Crítica. Coloca de inmediato las cortinas nocturnas\nen los muebles refrigerados abiertos y mantén cerradas las puertas de las cámaras. Las cámaras\nconservan la temperatura segura durante cuatro horas con las puertas cerradas; los muebles abiertos, solo\ndos horas. Registra temperaturas cada treinta minutos. Si la falla dura entre dos y cuatro horas, traslada el\nproducto de los muebles abiertos a las cámaras. Si supera cuatro horas, o el producto refrigerado pasó de\n7 °C por más de dos horas, retira el producto de la venta y regístralo en SIGMA como \"Falla de cadena de\nfrío\" con el formato de temperaturas como evidencia. El protocolo completo está en el Manual de apertura y\ncierre de tienda (MAN-OPS-007)."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P12",
+   "titulo": "¿Puedo regalar al personal el producto que ya se registró como merma?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    3
+   ],
+   "texto": "No. Una vez registrado en SIGMA, el producto mermado debe destruirse o desecharse conforme a la\npolítica; está prohibido que el personal lo consuma, se lo lleve, lo regale o lo venda, aun cuando el registro\nya esté autorizado. El producto apto para consumo pero no para venta solo puede canalizarse al programa\nde donación institucional mediante el convenio corporativo vigente y registrándolo con la causa \"Donación\"."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P13",
+   "titulo": "¿Qué pasa si detecto que un producto se vendió ya caducado?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    4
+   ],
+   "texto": "Retira de inmediato todas las unidades del mismo lote del piso de venta, registra la merma en SIGMA con\ncausa \"Caducidad\" y notifica el mismo día a la Gerencia Regional y al área de Aseguramiento de Calidad.\nSi el cliente afectado acude a la tienda, la devolución procede sin restricciones conforme al Procedimiento\nde devoluciones y cambios (PRO-SAC-021). La venta de producto caducado es un hallazgo crítico de\nauditoría, por lo que documenta en la bitácora qué falló en la revisión de fechas y qué acción correctiva\ntomaste."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P14",
+   "titulo": "¿Con qué frecuencia debo contar el inventario de cada departamento?",
+   "titulo_padre": "Mermas y perecederos",
+   "paginas": [
+    4
+   ],
+   "texto": "La frecuencia mínima de conteo por categoría está definida en la misma tabla de tolerancias de la Política\nde mermas y caducidad (POL-OPS-014) y va desde diaria en categorías de alta merma hasta trimestral en\nno comestibles. Los conteos se hacen preferentemente antes de abrir o después de cerrar, con al menos\ndos personas, una de ellas de un departamento distinto al que se cuenta. Adicionalmente participas en el\ninventario general semestral que coordina Finanzas."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P15",
+   "titulo": "Un cliente quiere devolver una licuadora que compró hace dos semanas. ¿Procede?",
+   "titulo_padre": "Servicio al cliente",
+   "paginas": [
+    4
+   ],
+   "texto": "Sí, siempre que presente el ticket de compra y el producto con su empaque original completo, accesorios y\nmanuales. Para electrodomésticos y electrónicos menores como licuadoras, tostadores, planchas o\ncafeteras, el cliente tiene 15 días con ticket para solicitar la devolución o el cambio en tienda; después de\nese plazo se le orienta para ejercer la garantía del fabricante en el centro de servicio autorizado. Si el\naparato presenta falla de funcionamiento dentro del plazo, la tienda realiza el cambio directamente sin\nremitir al cliente al fabricante. Si el cliente no trae el empaque original, la devolución requiere autorización\ndel Gerente de Tienda."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P16",
+   "titulo": "¿Puedo aceptar una devolución sin ticket?",
+   "titulo_padre": "Servicio al cliente",
+   "paginas": [
+    4
+   ],
+   "texto": "Sí, con restricciones. Solo procede para producto no perecedero y que no sea medicamento, cerrado, sin\nuso y del surtido activo de la tienda. El cliente presenta identificación oficial y el reembolso se hace\nexclusivamente en vale de tienda por el precio más bajo de los últimos treinta días. Un mismo cliente\npuede hacer como máximo tres devoluciones sin ticket en doce meses por un acumulado de tres mil pesos;\nel sistema bloquea la operación al exceder los límites y solo tú puedes liberar el bloqueo con justificación.\nConsulta el Procedimiento de devoluciones y cambios (PRO-SAC-021)."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P17",
+   "titulo": "¿Qué montos de devolución puedo autorizar yo y cuáles debo escalar?",
+   "titulo_padre": "Servicio al cliente",
+   "paginas": [
+    4
+   ],
+   "texto": "El Ejecutivo de Servicio al Cliente autoriza hasta 500 pesos; el Supervisor hasta 3,000; el Gerente de\nServicio al Cliente o Subgerente hasta 10,000; el Gerente de Tienda hasta 30,000. Por encima de 30,000\npesos se requiere además el visto bueno por correo del Gerente Regional de Servicio al Cliente antes de\nejecutar la operación. Independientemente del monto, siempre requieren tu autorización las devoluciones\nfuera de plazo por defecto de fabricación, la liberación de bloqueos por límites sin ticket, los casos con\nseñales de fraude y los electrodomésticos sin empaque original."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P18",
+   "titulo": "¿Cómo se atienden los pedidos en línea (ecommerce) que se recogen o devuelven en tienda?",
+   "titulo_padre": "Servicio al cliente",
+   "paginas": [
+    5
+   ],
+   "texto": "Los pedidos en línea con entrega en tienda se preparan en el área de \"Recoge en tienda\" y se entregan al\ncliente contra el código de recolección de la aplicación y una identificación. Si el cliente desea devolver un\nartículo de un pedido en línea, se localiza la transacción por número de pedido y se aplica el Procedimiento\nde devoluciones y cambios (PRO-SAC-021) con los mismos plazos que en tienda; el reembolso se hace al\nmedio de pago del pedido y lo gestiona el área de Ecommerce en un plazo de cinco a diez días hábiles. Si\nel pedido llegó incompleto o con un producto equivocado, el error es atribuible a la empresa y la devolución\nprocede sin restricciones de empaque dentro de los noventa días siguientes. Las incidencias recurrentes\nse reportan al Procedimiento de atención a pedidos en línea (PRO-ECO-009)."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P19",
+   "titulo": "¿Qué hago si sospecho que una devolución es fraudulenta?",
+   "titulo_padre": "Servicio al cliente",
+   "paginas": [
+    5
+   ],
+   "texto": "Solicita la presencia del Gerente de Servicio al Cliente o atiende personalmente el caso. Revisa las señales\nde alerta: ticket alterado o inexistente en sistema, empaque resellado, etiqueta de otra cadena, número de\nserie distinto al vendido o patrones de devoluciones frecuentes. Si decides que no procede, explícalo con\namabilidad, no retengas el producto ni el ticket y no confrontes al cliente. Documenta el caso en la bitácora\nde incidencias del módulo y, si hay indicios de delito, notifica a Prevención de Pérdidas conforme al\nprotocolo corporativo."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P20",
+   "titulo": "¿Cómo levanto un ticket a la Mesa de Servicio y qué prioridades existen?",
+   "titulo_padre": "Tecnología y mantenimiento",
+   "paginas": [
+    5
+   ],
+   "texto": "Entra al portal interno de la Mesa de Servicio, sección \"Reportar incidencia\", o llama a la extensión\ncorporativa de soporte si la tienda no tiene acceso al portal. Indica número de tienda, equipo afectado,\ndescripción breve, las acciones de primer nivel que ya realizaste y tu nombre y cargo; anota el folio en la\nbitácora. La prioridad la asignas al reportar y la Mesa de Servicio puede ajustarla. Los tiempos\ncomprometidos son los siguientes:\nPriori\ndad\nCuándo aplica Tiempo de primera\nrespuesta\nTiempo objetivo de\nsolución\nBaja Incidencia que no afecta la venta ni la operación (un handheld de\nvarios, una impresora de oficina).\n8 horas hábiles 5 días hábiles\nMedia Afecta parcialmente la operación pero existe alternativa (una caja\nsin impresora, una báscula de varias).\n4 horas hábiles 2 días hábiles\nAlta Afecta de forma importante la venta o la seguridad (varias cajas\nfuera, terminal bancaria general, remodelación mayor).\n1 hora 8 horas\nCrítica Detiene la operación de la tienda o pone en riesgo el producto o a\nlas personas (servidor caído, sin enlace de datos, planta de\nemergencia que no arranca, cámara de refrigeración fuera).\n15 minutos 4 horas"
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P21",
+   "titulo": "La impresora de una caja no imprime. ¿Qué hago antes de reportar?",
+   "titulo_padre": "Tecnología y mantenimiento",
+   "paginas": [
+    6
+   ],
+   "texto": "Pide al Jefe de Cajas que verifique que hay papel y que el rollo esté con la cara térmica hacia arriba; luego\napague la impresora, espere diez segundos y la encienda de nuevo. Si persiste, reinicie la terminal desde\nel menú del sistema (nunca desconectándola) y haga una impresión de prueba desde \"Diagnóstico\". Si la\nfalla continúa después del reinicio, levanta un ticket a la Mesa de Servicio con prioridad Media indicando\nnúmero de caja y modelo de impresora, y reasigna al cajero a otra caja. Una caja sin impresora no se abre\nal público salvo que el ticket digital esté habilitado y el cliente lo acepte."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P22",
+   "titulo": "¿Qué hago si la tienda pierde por completo el enlace de datos?",
+   "titulo_padre": "Tecnología y mantenimiento",
+   "paginas": [
+    6
+   ],
+   "texto": "Activa el modo de operación sin conexión en las cajas para seguir vendiendo y llama por teléfono a la\nMesa de Servicio para levantar el ticket con prioridad Crítica, ya que el portal no estará disponible. No\nmanipules el servidor de tienda ni el equipo de comunicaciones. Las ventas capturadas sin conexión se\nsincronizan automáticamente al restablecerse el enlace; verifica al cierre que el reporte de ventas del\nsistema coincida con el arqueo."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P23",
+   "titulo": "¿Cada cuánto debo revisar las temperaturas de refrigeradores y cámaras?",
+   "titulo_padre": "Tecnología y mantenimiento",
+   "paginas": [
+    6
+   ],
+   "texto": "En operación normal se registran al menos dos veces al día, en la apertura y en el cierre, y quedan en la\nbitácora. Durante una contingencia de energía o de equipo, cada treinta minutos en el formato de\ncontingencia. Si al restablecerse la energía una cámara no recupera su temperatura objetivo en sesenta\nminutos, levanta ticket a Mantenimiento."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P24",
+   "titulo": "Un proveedor o un cliente me pide el teléfono o el domicilio de un colaborador. ¿Puedo darlo?",
+   "titulo_padre": "Personal",
+   "paginas": [
+    6
+   ],
+   "texto": "No. La información de contacto y los datos personales de los empleados (teléfono, domicilio, correo\npersonal, número de seguridad social, datos familiares, horarios) son confidenciales y están protegidos por\nla legislación de protección de datos personales y por la política corporativa de privacidad. No se\ncomparten por canales no oficiales, ni verbalmente, ni por mensajería instantánea, ni a proveedores,\nclientes, autoridades sin requerimiento formal o compañeros de otra área. Cualquier solicitud de datos de\nun colaborador se canaliza a Recursos Humanos, que es el único área autorizada para atenderla y verificar\nsu legitimidad. Si alguien insiste, toma sus datos y remítelo al buzón oficial de RH."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "P25",
+   "titulo": "¿Qué hago si un colaborador no se presenta a su turno y no hay quien cubra la caja?",
+   "titulo_padre": "Personal",
+   "paginas": [
+    6
+   ],
+   "texto": "Reasigna al personal disponible priorizando cajas y perecederos; puedes convocar personal de descanso\ncon pago de tiempo extra conforme al Reglamento Interior de Trabajo y registrar el cambio de horario en el\nsistema de asistencia. Documenta la ausencia en la bitácora y notifícala a Recursos Humanos ese mismo\ndía para el seguimiento correspondiente. Si la falta de personal impide operar con seguridad (por ejemplo,\nuna sola persona en cajas en horario pico), informa a la Gerencia Regional para evaluar apoyo de tiendas\ncercanas."
+  },
+  {
+   "documento": "FAQ-OPS-001",
+   "titulo_documento": "Preguntas frecuentes para gerentes de tienda",
+   "version": "1.4",
+   "vigencia": "12 de enero de 2026",
+   "seccion": "7",
+   "titulo": "Control de cambios",
+   "titulo_padre": "",
+   "paginas": [
+    7
+   ],
+   "texto": "Versi\nón\nFecha Descripción del cambio Autorizó\n1.0 1 de agosto de\n2023\nEmisión inicial con 15 preguntas. Dirección de Operaciones de\nTienda\n1.1 15 de febrero de\n2024\nSe agregan preguntas sobre pedidos en línea y devoluciones\nsin ticket.\nDirección de Operaciones de\nTienda\n1.2 1 de agosto de\n2024\nSe agrega la tabla de prioridades de la Mesa de Servicio. Dirección de Operaciones de\nTienda\n1.3 1 de marzo de\n2025\nSe actualizan referencias a la Política de mermas y caducidad\nversión 3.2.\nDirección de Operaciones de\nTienda\n1.4 12 de enero de\n2026\nSe agregan preguntas sobre remodelaciones, datos\npersonales de colaboradores y ausencias; total de 25\npreguntas.\nDirección de Operaciones de\nTienda"
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "1",
+   "titulo": "Objetivo",
+   "titulo_padre": "",
+   "paginas": [
+    1
+   ],
+   "texto": "Estandarizar las actividades diarias de apertura y cierre de las tiendas de la cadena, el manejo de efectivo\nen cajas y fondo fijo, y la actuación del personal ante contingencias operativas frecuentes (fallas de\nenergía, obras y remodelaciones, incidencias de tecnología), de manera que cualquier Gerente o\nSubgerente en turno pueda operar una tienda con el mismo nivel de control y seguridad."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "1.1",
+   "titulo": "Alcance",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": "Aplica a todas las tiendas de la cadena en sus formatos supermercado y tienda de conveniencia ampliada.\nLas tiendas con horario de veinticuatro horas aplican las secciones de cierre como \"cierre administrativo\" a\nla hora que defina la Gerencia Regional, sin interrumpir la venta."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "1.2",
+   "titulo": "Roles que intervienen",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": " Gerente de Tienda: responsable último de la operación; autoriza el arqueo y firma la bitácora.\n Subgerente de Tienda o Gerente en turno: ejecuta la apertura o el cierre cuando el Gerente no está\npresente.\n Jefe de Cajas: responsable del efectivo, el fondo fijo, la asignación de cajones y el arqueo.\n Supervisor de Perecederos: verifica temperaturas y estado de refrigeradores y cámaras.\n Encargado de Mantenimiento de Tienda: revisa instalaciones y equipos; levanta tickets a\nMantenimiento corporativo.\n Vigilante de turno: ejecuta el recorrido de seguridad y controla el acceso del personal."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "2",
+   "titulo": "Horarios de referencia",
+   "titulo_padre": "",
+   "paginas": [
+    1
+   ],
+   "texto": "El horario estándar de atención al público es de 7:00 a 22:00 horas. Las variaciones por plaza se autorizan\npor la Gerencia Regional y se publican en la cartelera de la tienda y en el sitio web. La recepción de\nproveedores en andén se realiza de lunes a sábado entre las 6:00 y las 13:00 horas; fuera de ese horario\nsolo se recibe mercancía con cita autorizada por el Jefe de Recepción."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "3",
+   "titulo": "Checklist de apertura",
+   "titulo_padre": "",
+   "paginas": [
+    2
+   ],
+   "texto": "La apertura inicia noventa minutos antes de la hora de atención al público. Todas las actividades se\nregistran en la lista de verificación electrónica de la aplicación \"Tienda al Día\" y quedan respaldadas en la\nbitácora.\nHora Actividad Responsable\n5:30 Llegada del Gerente en turno y del Vigilante; desactivación de alarma con\nclave personal; registro de hora en bitácora.\nGerente en turno\n5:35 Recorrido perimetral exterior e interior: puertas, cortinas, cristales, señales de\nintrusión o daño.\nVigilante de turno\n5:45 Encendido de tableros eléctricos de iluminación de piso de venta y bodega;\nverificación de que no existan disparos de pastillas.\nEncargado de Mantenimiento\n5:50 Lectura y registro de temperaturas de cámaras de refrigeración y congelación\ny de muebles refrigerados de piso de venta.\nSupervisor de Perecederos\n6:00 Apertura de andén de recepción; verificación de citas de proveedores del día. Jefe de Recepción\n6:00 Ingreso del personal operativo por la puerta de empleados; registro de\nasistencia en reloj checador.\nVigilante de turno\n6:10 Retiro de producto caducado o próximo a vencer conforme a la Política de\nmermas y caducidad (POL-OPS-014); revisión de fechas en lácteos.\nSupervisor de Perecederos\n6:15 Encendido de servidores de tienda, terminales de punto de venta, básculas e\nimpresoras de caja; prueba de impresión en cada caja.\nJefe de Cajas\n6:30 Apertura de la caja fuerte con doble llave (Gerente y Jefe de Cajas); conteo del\nfondo fijo y armado de cajones de cambio.\nJefe de Cajas y Gerente en turno\n6:40 Surtido y frenteo de anaqueles prioritarios: pan, tortilla, lácteos, frutas y\nverduras.\nEncargados de departamento\n6:45 Limpieza de pasillos, sanitarios y área de cajas; colocación de tapetes y\nseñalización de piso mojado si aplica.\nPersonal de limpieza\n6:50 Verificación de precios exhibidos contra promociones vigentes del día;\ncolocación de material promocional.\nJefe de Abarrotes\n6:55 Reunión breve de arranque de turno (cinco minutos): metas del día,\npromociones, incidencias pendientes.\nGerente en turno\n7:00 Apertura de puertas al público; registro de hora de apertura en bitácora. Gerente en turno"
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "3.1",
+   "titulo": "Condiciones que impiden abrir",
+   "titulo_padre": "Checklist de apertura",
+   "paginas": [
+    2
+   ],
+   "texto": "No se abre la tienda al público, y se notifica de inmediato a la Gerencia Regional, cuando se presente\ncualquiera de las siguientes condiciones: ausencia de suministro de agua potable, falla total de energía sin\ngenerador operando, indicios de intrusión o robo (hasta que Prevención de Pérdidas libere la escena), fuga\nde gas o amoniaco, o inundación en piso de venta. En estos casos se coloca un aviso al público en la\npuerta principal con la hora estimada de apertura."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "4.1",
+   "titulo": "Composición",
+   "titulo_padre": "Manejo de fondo fijo",
+   "paginas": [
+    3
+   ],
+   "texto": "Cada tienda cuenta con un fondo fijo autorizado por la Dirección de Finanzas, cuyo monto depende del\nformato y del volumen de venta de la tienda. El fondo se compone de los cajones de cambio asignados a\ncada caja abierta y de una reserva de morralla y billetes de baja denominación resguardada en la caja\nfuerte."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "4.2",
+   "titulo": "Reglas de operación",
+   "titulo_padre": "Manejo de fondo fijo",
+   "paginas": [
+    3
+   ],
+   "texto": " El fondo fijo se cuenta íntegramente en la apertura y en el cierre por el Jefe de Cajas en presencia del\nGerente en turno; ambos firman el formato electrónico de arqueo de fondo.\n Cada cajón de cambio se entrega al cajero con un monto estándar registrado en el sistema; el cajero\ncuenta y firma de recibido antes de iniciar operación.\n Los retiros parciales de efectivo de las cajas (cortes parciales) se realizan cuando el efectivo en cajón\nsupere el límite establecido por Prevención de Pérdidas, y se depositan en la caja fuerte en sobre\nsellado con folio.\n Está prohibido usar el fondo fijo para gastos de la tienda, préstamos al personal o cambio a terceros\najenos a la operación. Los gastos menores se cubren con la caja chica administrativa, que es\nindependiente del fondo fijo.\n Cualquier faltante o sobrante en el fondo fijo se registra en la bitácora y se reporta al área de Tesorería\nel mismo día."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "5",
+   "titulo": "Checklist de cierre",
+   "titulo_padre": "",
+   "paginas": [
+    3,
+    4
+   ],
+   "texto": "El cierre inicia a la hora de término de atención al público y concluye con la activación de la alarma. Ningún\ncolaborador permanece en la tienda después de la activación de la alarma salvo el Vigilante nocturno\ncuando la plaza lo tenga asignado.\nHora Actividad Responsable\n21:30 Aviso por voceo de cierre en treinta minutos; se dejan de recibir clientes\nen el estacionamiento a las 21:50.\nGerente en turno\n21:45 Cierre escalonado de cajas: se mantienen abiertas como mínimo dos\ncajas hasta que salga el último cliente.\nJefe de Cajas\n22:00 Cierre de puertas al público; recorrido de piso de venta y sanitarios para\nconfirmar que no queden clientes.\nVigilante de turno\n22:05 Retiro de producto perecedero de exhibición abierta (panadería, comida\npreparada) y registro de merma en SIGMA.\nSupervisor de Perecederos\n22:10 Arqueo de cada caja conforme a la sección 6; entrega de sobres a caja\nfuerte.\nJefe de Cajas\n22:15 Lectura y registro de temperaturas de cámaras y muebles refrigerados;\nverificación de cortinas nocturnas en muebles abiertos.\nSupervisor de Perecederos\n22:20 Frenteo final de anaqueles y limpieza de piso de venta. Encargados de departamento\nHora Actividad Responsable\n22:30 Apagado de equipos no esenciales: iluminación de piso de venta al 30 %,\nbásculas, terminales de punto de venta (los servidores permanecen\nencendidos para el respaldo nocturno).\nJefe de Cajas y Encargado de\nMantenimiento\n22:40 Conciliación del arqueo consolidado contra el reporte de ventas del\nsistema; firma de la bitácora del día.\nGerente en turno\n22:45 Salida del personal por la puerta de empleados con revisión de\npertenencias conforme al Reglamento Interior de Trabajo.\nVigilante de turno\n22:55 Recorrido final de seguridad: puertas de andén, bodega, cuarto de\nmáquinas y oficinas cerradas con llave.\nVigilante de turno y Gerente en turno\n23:00 Activación de la alarma con clave personal del Gerente en turno; registro\nde hora en bitácora.\nGerente en turno"
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "6.1",
+   "titulo": "Cortes de caja",
+   "titulo_padre": "Arqueo de cajas",
+   "paginas": [
+    4
+   ],
+   "texto": "Cada cajero realiza un corte al término de su turno o cuando el sistema lo indique. El corte se ejecuta en la\nterminal de punto de venta con la opción \"Corte de cajero\", que imprime el reporte de ventas por forma de\npago. El cajero cuenta el efectivo en el área de conteo, fuera de la vista del público, en presencia del Jefe\nde Cajas."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "6.2",
+   "titulo": "Conciliación",
+   "titulo_padre": "Arqueo de cajas",
+   "paginas": [
+    4
+   ],
+   "texto": "El Jefe de Cajas compara el efectivo contado con el efectivo reportado por el sistema y registra la\ndiferencia. Las diferencias se clasifican como sigue:\nDiferencia por caja Clasificaci\nón\nAcción\nHasta 20.00 pesos Tolerable Se registra; no requiere acción adicional.\nDe 20.01 a 200.00 pesos Menor Se registra y se comenta con el cajero; tres eventos en un mes generan plan\nde mejora.\nDe 200.01 a 1,000.00 pesos Mayor Se registra, se reporta al Gerente de Tienda el mismo día y se levanta acta\nadministrativa.\nMás de 1,000.00 pesos Crítica Se reporta de inmediato al Gerente de Tienda y a Prevención de Pérdidas; se\nrevisa videograbación de la caja."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "6.3",
+   "titulo": "Depósito y retiro de valores",
+   "titulo_padre": "Arqueo de cajas",
+   "paginas": [
+    4
+   ],
+   "texto": "El efectivo del día se resguarda en la caja fuerte en sobres sellados con folio, uno por caja, y se entrega a\nla empresa de traslado de valores en el horario pactado. La entrega se realiza siempre por dos personas\n(Jefe de Cajas y Gerente en turno) y se registra en la bitácora con el folio de la guía de traslado."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "7.1",
+   "titulo": "Respaldo disponible",
+   "titulo_padre": "Protocolo ante fallas de energía",
+   "paginas": [
+    5
+   ],
+   "texto": "Todas las tiendas cuentan con planta de emergencia que alimenta iluminación de seguridad, servidores, al\nmenos cuatro terminales de punto de venta y los sistemas de refrigeración. La planta arranca\nautomáticamente en un lapso máximo de treinta segundos. Adicionalmente, las cámaras de refrigeración y\ncongelación conservan la temperatura interna dentro del rango seguro durante un periodo de respaldo de\ncuatro horas con las puertas cerradas, aun sin operación de la planta. Los muebles refrigerados abiertos de\npiso de venta conservan la temperatura únicamente durante dos horas con las cortinas nocturnas\ncolocadas."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "7.2",
+   "titulo": "Actuación inmediata",
+   "titulo_padre": "Protocolo ante fallas de energía",
+   "paginas": [
+    5
+   ],
+   "texto": "1 El Gerente en turno confirma que la planta de emergencia haya arrancado; si no arranca, el Encargado\nde Mantenimiento intenta el arranque manual y, si falla, se levanta ticket a Mantenimiento con prioridad\nCrítica.\n2 Se vocea al público con calma que la tienda continúa operando con energía de respaldo y se restringe\nel acceso a nuevos clientes hasta confirmar la estabilidad del suministro.\n3 El Supervisor de Perecederos coloca las cortinas nocturnas en todos los muebles refrigerados abiertos\ny mantiene cerradas las puertas de las cámaras; se prohíbe abrirlas salvo para las verificaciones de\ntemperatura.\n4 Se registra la temperatura de cámaras y muebles cada treinta minutos en el formato de contingencia.\n5 El Jefe de Cajas concentra la venta en las cajas alimentadas por la planta y activa el modo de\noperación sin conexión si el enlace de datos también se ve afectado."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "7.3",
+   "titulo": "Manejo de perecederos según duración de la falla",
+   "titulo_padre": "Protocolo ante fallas de energía",
+   "paginas": [
+    5
+   ],
+   "texto": " Menos de dos horas: no se requiere acción sobre el producto; se registra la incidencia en bitácora.\n Entre dos y cuatro horas: el producto de los muebles refrigerados abiertos se traslada a las cámaras\nde refrigeración. Se verifica la temperatura interna de una muestra de productos con termómetro de\npunción.\n Más de cuatro horas o temperatura interna fuera de rango: el producto refrigerado que haya\nsuperado los 7 °C durante más de dos horas y el producto congelado que muestre signos de\ndescongelación se retiran de la venta y se registran en SIGMA con la causa \"Falla de cadena de frío\".\nEl registro se acompaña del formato de contingencia con las lecturas de temperatura como evidencia\npara la reclamación al seguro.\n En todos los casos, al restablecerse la energía se verifica el arranque de compresores y se levanta\nticket a Mantenimiento si alguna cámara no recupera la temperatura objetivo en sesenta minutos."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "8.1",
+   "titulo": "Comunicación previa",
+   "titulo_padre": "Remodelaciones y obras en tienda",
+   "paginas": [
+    5
+   ],
+   "texto": "Toda obra o remodelación se notifica a la tienda por la Gerencia de Proyectos con al menos quince días de\nanticipación, con el plano de afectación, el calendario de trabajos y el nombre del residente de obra. El\nGerente de Tienda revisa el plan y confirma la fecha de inicio."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "8.2",
+   "titulo": "Regla de horario reducido",
+   "titulo_padre": "Remodelaciones y obras en tienda",
+   "paginas": [
+    6
+   ],
+   "texto": "Cuando una obra reduzca el área de venta disponible en más del 30 % de la superficie total de piso de\nventa, la tienda opera con horario reducido, autorizado por la Gerencia Regional, y se coloca aviso al\npúblico con al menos cuarenta y ocho horas de anticipación. En este caso, el Gerente de Tienda levanta un\nticket a Mantenimiento con prioridad Alta indicando la fecha de inicio, la duración estimada y las áreas\nafectadas, para que Mantenimiento coordine la reubicación de equipos y la señalización de seguridad. Si la\nreducción es igual o menor al 30 %, la tienda mantiene su horario habitual y solo se reporta la obra en la\nbitácora."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "8.3",
+   "titulo": "Seguridad durante la obra",
+   "titulo_padre": "Remodelaciones y obras en tienda",
+   "paginas": [
+    6
+   ],
+   "texto": " El área de obra se delimita con mamparas rígidas de piso a techo; no se permiten cintas o conos como\núnica barrera en piso de venta.\n Los trabajos que generen polvo o ruido excesivo se programan fuera del horario de atención al público.\n No se exhibe producto alimenticio a menos de tres metros de la zona de obra sin protección adicional.\n El personal de la constructora ingresa y sale exclusivamente por el acceso que designe el Gerente de\nTienda y porta identificación visible.\n Cualquier afectación a instalaciones eléctricas, hidráulicas o de refrigeración se reporta de inmediato a\nMantenimiento como incidencia, independientemente del ticket de la obra."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "9.1",
+   "titulo": "Impresoras de caja",
+   "titulo_padre": "Incidencias de tecnología (TI)",
+   "paginas": [
+    6
+   ],
+   "texto": "Ante una falla de impresora de caja (no imprime, imprime en blanco, atasco de papel o luz roja de error), el\ncajero avisa al Jefe de Cajas, quien realiza el siguiente procedimiento de primer nivel:\n1 Verificar que la impresora tenga papel y que el rollo esté colocado con la cara térmica hacia arriba.\n2 Apagar la impresora, esperar diez segundos y encenderla nuevamente (reinicio).\n3 Si persiste, reiniciar la terminal de punto de venta desde el menú del sistema, nunca desconectando la\nalimentación.\n4 Realizar una impresión de prueba desde la opción \"Diagnóstico\" de la terminal.\nSi la falla persiste después del reinicio, el Jefe de Cajas levanta un ticket a la Mesa de Servicio de TI con\nprioridad Media indicando el número de caja y el modelo de impresora, y reasigna al cajero a otra caja\ndisponible. Las cajas sin impresora funcional no se abren al público, salvo que el sistema tenga habilitado\nel envío de ticket digital y el cliente lo acepte."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "9.2",
+   "titulo": "Otras incidencias frecuentes",
+   "titulo_padre": "Incidencias de tecnología (TI)",
+   "paginas": [
+    7
+   ],
+   "texto": "Incidencia Acción de primer nivel en tienda Prioridad del ticket\nsi persiste\nTerminal de punto de venta sin acceso al\nsistema\nReiniciar terminal; verificar cable de red. Alta\nPérdida total del enlace de datos de la\ntienda\nActivar modo sin conexión en cajas; avisar a Mesa de\nServicio por teléfono.\nCrítica\nBáscula de perecederos no imprime\netiquetas\nReiniciar báscula; verificar rollo de etiquetas. Media\nHandheld de SIGMA Móvil no sincroniza Cerrar y abrir la aplicación; conectar a la red inalámbrica\nde tienda.\nBaja\nTerminal bancaria rechaza todas las\ntarjetas\nReiniciar terminal bancaria; probar con tarjeta de prueba\nde la tienda.\nAlta\nServidor de tienda apagado o sin\nrespuesta\nNo manipular; llamar de inmediato a Mesa de Servicio. Crítica"
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "9.3",
+   "titulo": "Cómo levantar un ticket",
+   "titulo_padre": "Incidencias de tecnología (TI)",
+   "paginas": [
+    7
+   ],
+   "texto": "Los tickets se levantan en el portal interno de la Mesa de Servicio, sección \"Reportar incidencia\", o por\nteléfono a la extensión corporativa de soporte cuando la tienda no tenga acceso al portal. Cada ticket debe\nindicar número de tienda, equipo afectado, descripción breve, acciones de primer nivel ya realizadas y\nnombre y cargo de quien reporta. El folio del ticket se anota en la bitácora del día."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "10.1",
+   "titulo": "Contenido mínimo",
+   "titulo_padre": "Bitácora de tienda",
+   "paginas": [
+    7
+   ],
+   "texto": "La bitácora es el registro oficial de la operación diaria y se lleva en la aplicación \"Tienda al Día\". Cada día\ndebe contener como mínimo: hora de desactivación y activación de alarma, nombres y cargos de quienes\nabrieron y cerraron, resultado del arqueo consolidado, lecturas de temperatura de apertura y cierre,\nincidencias operativas y de seguridad con hora y acción tomada, folios de tickets levantados a\nMantenimiento y a Mesa de Servicio, visitas de autoridades o de auditoría, y observaciones del Gerente en\nturno."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "10.2",
+   "titulo": "Conservación y revisión",
+   "titulo_padre": "Bitácora de tienda",
+   "paginas": [
+    7
+   ],
+   "texto": "La bitácora electrónica se conserva por un mínimo de veinticuatro meses. El Gerente de Tienda la revisa y\nfirma diariamente; el Gerente Regional la revisa al menos una vez por semana y en cada visita a la tienda.\nCuando la aplicación no esté disponible, la bitácora se lleva en el formato impreso de contingencia y se\ntranscribe al sistema dentro de las cuarenta y ocho horas siguientes."
+  },
+  {
+   "documento": "MAN-OPS-007",
+   "titulo_documento": "Manual de apertura y cierre de tienda",
+   "version": "2.5",
+   "vigencia": "1 de octubre de 2025",
+   "seccion": "11",
+   "titulo": "Control de cambios",
+   "titulo_padre": "",
+   "paginas": [
+    8
+   ],
+   "texto": "Versi\nón\nFecha Descripción del cambio Autorizó\n1.0 1 de junio de 2021 Emisión inicial del manual. Dirección de Operaciones de\nTienda\n2.0 1 de abril de 2023 Se sustituye la bitácora en papel por la aplicación \"Tienda al\nDía\"; se agregan checklists con hora y responsable.\nDirección de Operaciones de\nTienda\n2.1 1 de noviembre de\n2023\nSe agrega la tabla de clasificación de diferencias en arqueo. Dirección de Operaciones de\nTienda\n2.2 1 de mayo de\n2024\nSe actualiza el protocolo ante fallas de energía con los\ntiempos de respaldo de cámaras y muebles.\nDirección de Operaciones de\nTienda\n2.5 1 de octubre de\n2025\nSe incorpora la regla de horario reducido por obras que\nafecten más del 30 % del área de venta y la sección de\nincidencias de TI.\nDirección de Operaciones de\nTienda"
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "1",
+   "titulo": "Objetivo",
+   "titulo_padre": "",
+   "paginas": [
+    1
+   ],
+   "texto": "Establecer los lineamientos, criterios y responsabilidades para la prevención, identificación, registro y\ncontrol de las mermas en las tiendas de la cadena, así como las reglas de manejo de producto próximo a\nvencer y de producto caducado, con el fin de proteger la rentabilidad de la operación, garantizar la\nseguridad alimentaria de nuestros clientes y cumplir con la normatividad sanitaria aplicable en México."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "1.1",
+   "titulo": "Alcance",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": "Esta política aplica a todas las tiendas de formato supermercado, a los centros de distribución regionales y\na las áreas corporativas que intervienen en la cadena de abasto. Es de observancia obligatoria para todo el\npersonal operativo, supervisores, gerentes de departamento, gerentes de tienda y personal de auditoría\ninterna."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "1.2",
+   "titulo": "Documentos relacionados",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": " Procedimiento de recepción de mercancía en andén (PRO-LOG-003).\n Manual de apertura y cierre de tienda (MAN-OPS-007).\n Procedimiento de devoluciones y cambios (PRO-SAC-021).\n Guía de manejo higiénico de alimentos (GUI-CAL-002).\n Preguntas frecuentes para gerentes de tienda (FAQ-OPS-001)."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "2",
+   "titulo": "Definiciones",
+   "titulo_padre": "",
+   "paginas": [
+    1,
+    2
+   ],
+   "texto": "Para efectos de esta política se entenderá por:\n Merma: toda pérdida de valor de inventario que no se convierte en venta. Se expresa como porcentaje\ndel valor de la venta neta del periodo en la categoría correspondiente.\n Merma conocida: aquella que se identifica físicamente y se registra en sistema con una causa\nespecífica, por ejemplo producto caducado, dañado en manipulación, roto en piso de venta,\ndecomisado por autoridad sanitaria o retirado por alerta de calidad del proveedor.\n Merma desconocida: la diferencia entre el inventario teórico del sistema y el inventario físico contado,\nque no puede atribuirse a una causa registrada. Incluye robo interno, robo externo, errores de captura\nen cajas, errores de recepción y errores de conteo.\n Caducidad: fecha límite impresa por el fabricante o envasador a partir de la cual el producto no debe\nvenderse ni consumirse. Se identifica en el empaque con las leyendas \"caducidad\", \"consumir antes\nde\" o \"fecha de vencimiento\".\n Fecha de consumo preferente: fecha a partir de la cual el producto puede perder propiedades\norganolépticas sin representar riesgo sanitario. Para efectos de exhibición se trata igual que la fecha de\ncaducidad.\n PVC (próximo a vencer): producto cuya fecha de caducidad se encuentra dentro de la ventana de\nrebaja escalonada definida en la sección 6 de esta política.\n Retiro de anaquel: acción de quitar físicamente el producto del área de venta y trasladarlo al área de\nmerma o al área de rebaja, según corresponda.\n SIGMA: Sistema Integral de Gestión de Mermas y Abasto. Es el sistema corporativo donde se registran\nlos movimientos de inventario, las mermas conocidas y los ajustes por conteo físico."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "3.1",
+   "titulo": "Prevención antes que registro",
+   "titulo_padre": "Principios generales",
+   "paginas": [
+    2
+   ],
+   "texto": "La primera línea de control de merma es el pedido correcto. Los gerentes de departamento deben\napoyarse en las sugerencias de reabasto del sistema y ajustar las cantidades considerando la rotación real\nde la tienda, la estacionalidad y los eventos promocionales. Un sobreinventario en perecederos es la\nprincipal causa de merma conocida en la cadena."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "3.2",
+   "titulo": "Rotación PEPS",
+   "titulo_padre": "Principios generales",
+   "paginas": [
+    2
+   ],
+   "texto": "Toda la mercancía se exhibe y se surte bajo el principio de primeras entradas, primeras salidas (PEPS). El\nproducto con fecha más próxima se coloca al frente del anaquel y el producto recién recibido se coloca\ndetrás. Esta regla aplica también en bodega, cámaras de refrigeración y congelación."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "3.3",
+   "titulo": "Registro oportuno",
+   "titulo_padre": "Principios generales",
+   "paginas": [
+    2
+   ],
+   "texto": "Ninguna merma conocida puede destruirse o desecharse sin haber sido registrada previamente en SIGMA.\nEl registro se realiza el mismo día en que se detecta la merma, antes del cierre operativo de la tienda."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "3.4",
+   "titulo": "Trazabilidad",
+   "titulo_padre": "Principios generales",
+   "paginas": [
+    2
+   ],
+   "texto": "Cada registro de merma debe contar con causa, cantidad, código de producto, usuario que registra y\nusuario que autoriza. Los registros son auditables durante un periodo de veinticuatro meses."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "4",
+   "titulo": "Tabla de tolerancias de merma por categoría",
+   "titulo_padre": "",
+   "paginas": [
+    3
+   ],
+   "texto": "La siguiente tabla establece el nivel de merma total (conocida más desconocida) considerado aceptable\npara cada categoría, medido mensualmente como porcentaje de la venta neta de la categoría. El umbral de\nalerta indica el nivel a partir del cual la tienda debe presentar un plan de acción documentado ante la\nGerencia Regional de Operaciones.\nCategoría Tolerancia mensual (% de venta) Umbral de alerta (%) Frecuencia de conteo\nLácteos 1.8 2.8 Semanal\nPanadería 3.5 4.5 Diaria\nCarnes 2.5 3.5 Diaria\nFrutas y verduras 4.5 5.5 Diaria\nAbarrotes 0.6 1.6 Mensual\nBebidas 0.8 1.8 Mensual\nLimpieza 0.4 1.4 Trimestral\nCuidado personal 0.5 1.5 Trimestral"
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "4.1",
+   "titulo": "Interpretación de la tabla",
+   "titulo_padre": "Tabla de tolerancias de merma por categoría",
+   "paginas": [
+    3
+   ],
+   "texto": "Las tolerancias son metas operativas, no autorizaciones para desechar producto. Una tienda que se\nmantenga por debajo de la tolerancia en una categoría no queda exenta de registrar cada merma\nindividual. Cuando la merma acumulada del mes supera el umbral de alerta, el Gerente de Tienda tiene\ncinco días hábiles para enviar a la Gerencia Regional un plan de acción con causas raíz identificadas,\nacciones correctivas y fecha compromiso."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "4.2",
+   "titulo": "Revisión de las tolerancias",
+   "titulo_padre": "Tabla de tolerancias de merma por categoría",
+   "paginas": [
+    3
+   ],
+   "texto": "Las tolerancias se revisan una vez al año por la Dirección de Operaciones de Tienda en conjunto con la\nDirección de Finanzas, considerando el comportamiento histórico de la cadena, los cambios en el surtido y\nlas condiciones del mercado. Cualquier modificación se publica mediante una nueva versión de esta\npolítica; las tiendas no pueden aplicar tolerancias distintas a las aquí publicadas."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "5.1",
+   "titulo": "Regla general para perecederos",
+   "titulo_padre": "Reglas de retiro de anaquel",
+   "paginas": [
+    3
+   ],
+   "texto": "Todo producto perecedero se retira del anaquel un día antes de la fecha de caducidad impresa en el\nempaque. Esto significa que el último día de exhibición y venta es dos días calendario antes de la fecha de\ncaducidad. El producto retirado se registra en SIGMA con la causa \"Caducidad\" el mismo día del retiro."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "5.2",
+   "titulo": "Regla específica para lácteos",
+   "titulo_padre": "Reglas de retiro de anaquel",
+   "paginas": [
+    3
+   ],
+   "texto": "Los productos de la categoría Lácteos (leche fresca, yogur, quesos frescos, cremas y postres refrigerados)\nse retiran del anaquel dos días antes de la fecha de caducidad. Esta regla más estricta responde a la\nsensibilidad de la cadena de frío y al comportamiento del cliente, que revisa con mayor frecuencia las\nfechas en esta categoría."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "5.3",
+   "titulo": "Producto sin fecha visible",
+   "titulo_padre": "Reglas de retiro de anaquel",
+   "paginas": [
+    4
+   ],
+   "texto": "El producto perecedero cuya fecha de caducidad sea ilegible, esté borrada o haya sido cubierta por una\netiqueta de precio, se retira de inmediato y se registra como merma con causa \"Etiquetado deficiente\". El\nSupervisor de Perecederos reporta el caso al área de Calidad para seguimiento con el proveedor."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "5.4",
+   "titulo": "Producto abierto o con empaque comprometido",
+   "titulo_padre": "Reglas de retiro de anaquel",
+   "paginas": [
+    4
+   ],
+   "texto": "Todo producto con empaque roto, abombado, con fugas o con sello de garantía violado se retira del\nanaquel de inmediato, independientemente de la fecha de caducidad, y se registra con la causa \"Daño de\nempaque\"."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "5.5",
+   "titulo": "Revisión de fechas",
+   "titulo_padre": "Reglas de retiro de anaquel",
+   "paginas": [
+    4
+   ],
+   "texto": "La revisión de fechas de caducidad en piso de venta se realiza conforme al siguiente calendario mínimo:\nÁrea Frecuencia mínima de revisión Responsable\nLácteos y refrigerados Dos veces al día (apertura y turno vespertino) Supervisor de Perecederos\nPanadería y tortillería Al inicio de cada turno Encargado de Panadería\nCarnes, pescados y mariscos Al inicio de cada turno Encargado de Carnes\nFrutas y verduras Revisión visual continua; retiro al detectar deterioro Encargado de Frutas y\nVerduras\nAbarrotes y bebidas Semanal por pasillo, conforme a calendario de la tienda Jefe de Abarrotes\nLimpieza y cuidado personal Mensual Jefe de No Comestibles"
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "6",
+   "titulo": "Rebajas escalonadas para producto próximo a vencer",
+   "titulo_padre": "",
+   "paginas": [
+    4
+   ],
+   "texto": "Con el objetivo de recuperar el mayor valor posible antes del retiro de anaquel, el producto perecedero\nidentificado como PVC se marca con etiqueta de rebaja de color naranja y se reubica en el módulo de\n\"Última oportunidad\" de cada departamento. La rebaja aplica sobre el precio regular vigente y sigue la\nsiguiente escala:\nDías restantes antes de la fecha de caducidad Descuento sobre precio regular\n5 días 15 %\n4 días 25 %\n3 días 35 %\n2 días 50 %\n1 día (solo perecederos no lácteos) 60 %"
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "6.1",
+   "titulo": "Reglas de aplicación",
+   "titulo_padre": "Rebajas escalonadas para producto próximo a vencer",
+   "paginas": [
+    4,
+    5
+   ],
+   "texto": " La rebaja escalonada no aplica a productos en promoción de folleto ni a productos con precio ya\nreducido por otra campaña; en esos casos prevalece el descuento mayor, nunca se acumulan.\n La etiqueta de rebaja debe indicar el precio final y la fecha de caducidad de forma visible.\n El módulo de \"Última oportunidad\" se revisa al inicio de cada turno y el producto que alcance la fecha\nde retiro de anaquel se registra en SIGMA con causa \"Caducidad\", sin excepción.\n Los lácteos salen del módulo de rebaja al llegar a dos días antes de la caducidad, conforme a la regla\nde la sección 5.2."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "6.2",
+   "titulo": "Categorías excluidas de la rebaja",
+   "titulo_padre": "Rebajas escalonadas para producto próximo a vencer",
+   "paginas": [
+    5
+   ],
+   "texto": "No se aplica rebaja escalonada a fórmulas infantiles, suplementos alimenticios, medicamentos de libre\nventa ni a productos que la autoridad sanitaria haya sujetado a retiro. Estos productos se retiran conforme\na las reglas de la sección 5 y se registran como merma."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "7.1",
+   "titulo": "Registro de merma conocida",
+   "titulo_padre": "Procedimiento de registro de merma en SIGMA",
+   "paginas": [
+    5
+   ],
+   "texto": "1 El colaborador que detecta el producto lo separa físicamente y lo traslada al área de merma del\ndepartamento, identificada con la charola roja.\n2 El Supervisor o Encargado del departamento escanea el código de barras del producto en la terminal\nportátil (handheld) con la aplicación SIGMA Móvil, módulo \"Registro de merma\".\n3 Selecciona la causa de merma del catálogo: Caducidad, Daño de empaque, Daño en manipulación,\nDecomiso sanitario, Alerta de calidad, Degustación autorizada, Etiquetado deficiente u Otro (requiere\ncomentario obligatorio).\n4 Captura la cantidad de unidades o el peso en kilogramos, según la unidad de medida del artículo.\n5 Confirma el registro. El sistema genera un folio de merma con formato MER-AAAA-TTTT-NNNNNN,\ndonde AAAA es el año, TTTT el número de tienda y NNNNNN un consecutivo.\n6 El Gerente de Tienda o el Subgerente en turno autoriza el lote de mermas del día desde la consola\nSIGMA Escritorio antes de las 22:00 horas.\n7 Una vez autorizado el lote, el producto se destruye o se desecha conforme a la sección 8; el producto\nno puede permanecer en tienda más de veinticuatro horas después de su registro."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "7.2",
+   "titulo": "Registro de merma desconocida",
+   "titulo_padre": "Procedimiento de registro de merma en SIGMA",
+   "paginas": [
+    5
+   ],
+   "texto": "La merma desconocida se determina exclusivamente mediante conteos físicos de inventario. El resultado\ndel conteo se carga en SIGMA en el módulo \"Ajuste por conteo\" y el sistema calcula automáticamente la\ndiferencia contra el inventario teórico. Los ajustes por conteo requieren autorización del Gerente de Tienda\ny, cuando el valor absoluto del ajuste supere los cincuenta mil pesos en una sola categoría, la autorización\nadicional del Gerente Regional de Operaciones."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "7.3",
+   "titulo": "Corrección de registros",
+   "titulo_padre": "Procedimiento de registro de merma en SIGMA",
+   "paginas": [
+    5
+   ],
+   "texto": "Un registro de merma solo puede cancelarse el mismo día de su captura y únicamente por el Gerente de\nTienda, indicando el motivo en el campo de observaciones. No se permiten cancelaciones en días\nposteriores; cualquier error detectado después se corrige mediante un ajuste compensatorio con referencia\nal folio original."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "8",
+   "titulo": "Disposición final del producto mermado",
+   "titulo_padre": "",
+   "paginas": [
+    5,
+    6
+   ],
+   "texto": " El producto caducado o dañado se coloca en los contenedores de merma identificados con bolsa negra\ny se resguarda en el área de basura orgánica o inorgánica, según corresponda, hasta su recolección.\n Está estrictamente prohibido que el personal consuma, se lleve a casa, regale o venda producto\nmermado, aun cuando ya haya sido registrado en SIGMA. El incumplimiento se considera falta grave\nconforme al Reglamento Interior de Trabajo.\n El producto apto para consumo humano pero no apto para venta (por ejemplo, empaque dañado sin\nafectar el contenido) puede canalizarse al programa de donación institucional únicamente a través del\nconvenio corporativo vigente y con el registro correspondiente en SIGMA bajo la causa \"Donación\".\n Los productos de carnes, pescados y mariscos retirados se desnaturalizan con el desinfectante\nautorizado antes de su disposición para evitar su reutilización."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "9",
+   "titulo": "Responsabilidades por rol",
+   "titulo_padre": "",
+   "paginas": [
+    6
+   ],
+   "texto": "Rol Responsabilidades principales\nGerente de Tienda Autorizar diariamente el lote de mermas en SIGMA; dar seguimiento al indicador de\nmerma por categoría; presentar planes de acción cuando se supere el umbral de\nalerta; garantizar la ejecución de los conteos programados.\nSubgerente de Tienda Suplir al Gerente en la autorización de mermas; supervisar la aplicación de las rebajas\nescalonadas; verificar la correcta disposición del producto mermado.\nSupervisor de Perecederos Coordinar la revisión de fechas en refrigerados y lácteos; asegurar el cumplimiento de\nlas reglas de retiro de anaquel; registrar mermas en SIGMA Móvil.\nEncargados de departamento Ejecutar la rotación PEPS; identificar y marcar producto PVC; registrar mermas de su\ndepartamento; participar en los conteos.\nJefe de Recepción Verificar fechas de caducidad y estado del empaque al recibir mercancía; rechazar\nproducto con vida de anaquel insuficiente conforme al PRO-LOG-003.\nAuditoría Interna Realizar visitas de verificación; validar la consistencia entre registros de SIGMA y\nevidencia física; emitir hallazgos y dar seguimiento a su cierre.\nGerencia Regional de Operaciones Consolidar el indicador regional; aprobar planes de acción; autorizar ajustes por\nconteo de alto valor."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "10",
+   "titulo": "Conteos de inventario",
+   "titulo_padre": "",
+   "paginas": [
+    6
+   ],
+   "texto": "La frecuencia de conteo indicada en la tabla de la sección 4 es la mínima obligatoria por categoría. Los\nconteos se realizan preferentemente antes de la apertura de la tienda o después del cierre, y siempre con\nal menos dos colaboradores por área, uno de los cuales debe pertenecer a un departamento distinto al\ncontado. Adicionalmente, la tienda participa en el inventario general semestral coordinado por la Dirección\nde Finanzas."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "11.1",
+   "titulo": "Auditorías programadas",
+   "titulo_padre": "Auditoría y cumplimiento",
+   "paginas": [
+    6
+   ],
+   "texto": "Auditoría Interna realiza al menos dos visitas por tienda al año. En cada visita se verifica una muestra\naleatoria de folios de merma, la existencia física de producto registrado y no dispuesto, el cumplimiento de\nlas reglas de retiro de anaquel y la correcta aplicación de las etiquetas de rebaja."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "11.2",
+   "titulo": "Auditorías no programadas",
+   "titulo_padre": "Auditoría y cumplimiento",
+   "paginas": [
+    7
+   ],
+   "texto": "La Gerencia Regional puede solicitar auditorías no programadas cuando una tienda supere el umbral de\nalerta en dos meses consecutivos en la misma categoría o cuando se detecten patrones atípicos en los\nregistros de SIGMA, como concentración de mermas en un solo usuario o registros fuera del horario\noperativo."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "11.3",
+   "titulo": "Hallazgos y sanciones",
+   "titulo_padre": "Auditoría y cumplimiento",
+   "paginas": [
+    7
+   ],
+   "texto": "Los hallazgos se clasifican como menores, mayores o críticos. Los hallazgos críticos (por ejemplo, venta\nde producto caducado o destrucción de producto sin registro) se reportan a Recursos Humanos para la\naplicación de las medidas disciplinarias que correspondan conforme al Reglamento Interior de Trabajo y a\nla legislación laboral vigente."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "12",
+   "titulo": "Indicadores de seguimiento",
+   "titulo_padre": "",
+   "paginas": [
+    7
+   ],
+   "texto": "La Dirección de Operaciones de Tienda publica mensualmente en el tablero corporativo los siguientes\nindicadores por tienda y por categoría:\n Merma total como porcentaje de la venta neta.\n Proporción de merma conocida sobre merma total (meta: al menos 70 %).\n Porcentaje de folios de merma autorizados dentro del mismo día (meta: 100 %).\n Recuperación por rebaja escalonada como porcentaje del valor de producto PVC identificado.\n Cumplimiento del calendario de conteos."
+  },
+  {
+   "documento": "POL-OPS-014",
+   "titulo_documento": "Política de mermas y caducidad",
+   "version": "3.2",
+   "vigencia": "1 de marzo de 2025",
+   "seccion": "13",
+   "titulo": "Control de cambios",
+   "titulo_padre": "",
+   "paginas": [
+    7
+   ],
+   "texto": "Versi\nón\nFecha Descripción del cambio Autorizó\n1.0 15 de enero de\n2022\nEmisión inicial de la política. Dirección de Operaciones de\nTienda\n2.0 1 de febrero de\n2023\nSe incorpora el sistema SIGMA como sistema único de\nregistro; se elimina el formato en papel.\nDirección de Operaciones de\nTienda\n3.0 1 de marzo de\n2024\nSe actualiza la tabla de tolerancias por categoría y se agrega\nla regla de retiro de lácteos dos días antes de la caducidad.\nDirección de Operaciones de\nTienda\n3.1 1 de septiembre de\n2024\nSe ajusta la escala de rebajas para producto próximo a\nvencer y se agrega la sección de categorías excluidas.\nDirección de Operaciones de\nTienda\n3.2 1 de marzo de\n2025\nRevisión anual sin cambio en tolerancias; se precisan\nresponsabilidades de Auditoría Interna y se agregan\nindicadores de seguimiento.\nDirección de Operaciones de\nTienda"
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "1",
+   "titulo": "Objetivo",
+   "titulo_padre": "",
+   "paginas": [
+    1
+   ],
+   "texto": "Definir las reglas, plazos, requisitos y niveles de autorización para atender las solicitudes de devolución,\ncambio y reembolso que presentan los clientes en tienda, de manera consistente en toda la cadena,\ncuidando la experiencia del cliente y protegiendo a la empresa contra abusos y fraudes."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "1.1",
+   "titulo": "Alcance",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": "Aplica a todas las tiendas físicas de la cadena y al módulo de Servicio al Cliente de cada una. Las\ndevoluciones de pedidos realizados a través del sitio de comercio electrónico y de la aplicación móvil se\nrigen adicionalmente por el Procedimiento de atención a pedidos en línea (PRO-ECO-009); cuando el\ncliente acuda a tienda con un pedido en línea, se aplica el presente procedimiento en lo que no se oponga\na aquel."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "1.2",
+   "titulo": "Principio de servicio",
+   "titulo_padre": "Objetivo",
+   "paginas": [
+    1
+   ],
+   "texto": "La cadena parte de la confianza en el cliente. Ante la duda, el personal debe buscar la forma de resolver la\nsolicitud dentro de las reglas aquí establecidas, escalando al nivel de autorización correspondiente en lugar\nde negar la atención. La negativa a una devolución debe explicarse siempre con amabilidad y con\nreferencia a la regla aplicable."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "2",
+   "titulo": "Definiciones",
+   "titulo_padre": "",
+   "paginas": [
+    1,
+    2
+   ],
+   "texto": " Devolución: entrega del producto por parte del cliente a cambio del reembolso de su importe.\n Cambio: entrega del producto por parte del cliente a cambio de otro producto igual o de valor\nequivalente. Si el producto nuevo tiene un precio mayor, el cliente paga la diferencia; si es menor, la\ndiferencia se entrega en vale de tienda.\n Ticket: comprobante de compra impreso o digital emitido por la cadena. El ticket digital que el cliente\nmuestre desde la aplicación móvil tiene la misma validez que el impreso.\n Vale de tienda: documento con código de barras emitido por el sistema de punto de venta, con valor\nnominal en pesos, canjeable únicamente en tiendas de la cadena. Tiene vigencia de doce meses a\npartir de su emisión.\n Producto perecedero: alimento con fecha de caducidad corta que requiere cadena de frío o\ncondiciones especiales de conservación: lácteos, carnes, pescados, mariscos, frutas, verduras,\npanadería, tortillería y alimentos preparados.\n Electrodomésticos y electrónicos menores: aparatos de uso doméstico de venta en tienda tales\ncomo licuadoras, tostadores, planchas, cafeteras, ventiladores, audífonos, bocinas portátiles y\naccesorios de cómputo.\n SIGMA: Sistema Integral de Gestión de Mermas y Abasto, donde se registra el destino del producto\ndevuelto."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "3",
+   "titulo": "Plazos de devolución por tipo de producto",
+   "titulo_padre": "",
+   "paginas": [
+    2
+   ],
+   "texto": "Los plazos se cuentan a partir de la fecha de compra que aparece en el ticket. Cuando el plazo se expresa\nen días, se trata de días naturales. La siguiente tabla es la referencia oficial para todo el personal de\ntienda:\nTipo de producto Plazo para\ndevolución o\ncambio\nRequisitos\nAbarrotes y no perecederos 30 días Ticket de compra; producto cerrado y en buen estado.\nPerecederos 48 horas Ticket de compra; el producto debe presentar defecto de\ncalidad (descomposición, mal olor, cuerpo extraño,\ncaducidad vencida al momento de la compra).\nElectrodomésticos y electrónicos\nmenores\n30 días naturales Ticket de compra, empaque original completo con\naccesorios y manuales.\nRopa y textiles 30 días Ticket de compra; prenda sin uso, con etiquetas originales.\nMedicamentos Sin devolución No aplica, por disposición sanitaria. Únicamente procede\ncambio por defecto de fabricación visible o error de\ndespacho documentado.\nArtículos de temporada (navideños,\nescolares, etc.)\n15 días Ticket de compra; producto cerrado. No procede después\nde concluida la temporada.\nVales, tarjetas de regalo y recargas Sin devolución No aplica una vez activados."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "3.1",
+   "titulo": "Notas sobre perecederos",
+   "titulo_padre": "Plazos de devolución por tipo de producto",
+   "paginas": [
+    2
+   ],
+   "texto": "La devolución de perecederos procede únicamente por defecto de calidad; no procede por cambio de\nopinión del cliente. El personal de Servicio al Cliente no debe exigir que el cliente traiga físicamente el\nproducto en descomposición cuando presente evidencia fotográfica razonable y el ticket de compra; en ese\ncaso se registra la devolución con la observación \"Evidencia fotográfica\" y se solicita al cliente desechar el\nproducto."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "3.2",
+   "titulo": "Notas sobre electrodomésticos y electrónicos menores",
+   "titulo_padre": "Plazos de devolución por tipo de producto",
+   "paginas": [
+    2
+   ],
+   "texto": "El producto debe presentarse con todos los accesorios, manuales y empaque original. Si el producto\npresenta falla de funcionamiento dentro del plazo, la tienda realiza el cambio o la devolución directamente\nsin remitir al cliente al centro de servicio del fabricante. Después del plazo de tienda, el cliente ejerce la\ngarantía del fabricante conforme a la póliza incluida en el empaque; el módulo de Servicio al Cliente le\nproporciona los datos de contacto del centro de servicio autorizado."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "3.3",
+   "titulo": "Productos abiertos",
+   "titulo_padre": "Plazos de devolución por tipo de producto",
+   "paginas": [
+    3
+   ],
+   "texto": "Los productos de abarrotes abiertos o parcialmente consumidos únicamente se aceptan en devolución\ncuando el cliente manifieste un defecto de calidad (sabor, olor, cuerpo extraño, empaque interno dañado).\nEn estos casos se levanta además un reporte de calidad para el proveedor a través del área de\nAseguramiento de Calidad."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "4.1",
+   "titulo": "Producto con defecto de fabricación",
+   "titulo_padre": "Excepciones a los plazos",
+   "paginas": [
+    3
+   ],
+   "texto": "Cuando un producto no perecedero presente un defecto de fabricación evidente, la tienda acepta la\ndevolución o el cambio aun cuando haya vencido el plazo de la tabla, siempre que el cliente presente el\nticket y la compra no tenga más de noventa días. Estos casos requieren autorización del Gerente de\nServicio al Cliente."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "4.2",
+   "titulo": "Error de la tienda",
+   "titulo_padre": "Excepciones a los plazos",
+   "paginas": [
+    3
+   ],
+   "texto": "Si el error es atribuible a la tienda (precio cobrado distinto al exhibido, producto equivocado entregado en\npedido en línea, doble cobro), la devolución procede en cualquier momento dentro de los noventa días\nsiguientes a la compra y no requiere que el producto esté cerrado."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "4.3",
+   "titulo": "Alertas de calidad y retiros del mercado",
+   "titulo_padre": "Excepciones a los plazos",
+   "paginas": [
+    3
+   ],
+   "texto": "Cuando exista una alerta de calidad emitida por el proveedor o por la autoridad sanitaria, la devolución del\nproducto afectado procede sin ticket, sin plazo y sin requisitos de empaque. El personal consulta el listado\nde alertas vigentes en el portal interno antes de aplicar esta excepción y registra la devolución con la causa\n\"Alerta de calidad\"."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "4.4",
+   "titulo": "Promociones y liquidaciones",
+   "titulo_padre": "Excepciones a los plazos",
+   "paginas": [
+    3
+   ],
+   "texto": "Los productos adquiridos en liquidación final identificados con etiqueta amarilla de \"Venta final\" no admiten\ndevolución por cambio de opinión, únicamente por defecto. Esta condición debe estar señalada en el\nanaquel y en el ticket."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "5.1",
+   "titulo": "Condiciones",
+   "titulo_padre": "Devoluciones sin ticket",
+   "paginas": [
+    3
+   ],
+   "texto": "El cliente que no presente ticket puede solicitar la devolución de producto no perecedero y no medicamento\nsiempre que:\n El producto esté cerrado, sin uso y en condiciones de reventa.\n El producto forme parte del surtido activo de la tienda y su código de barras sea reconocido por el\nsistema.\n El cliente presente una identificación oficial vigente, cuyos datos se capturan en el sistema únicamente\npara el control antifraude descrito en la sección 8."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "5.2",
+   "titulo": "Forma de reembolso",
+   "titulo_padre": "Devoluciones sin ticket",
+   "paginas": [
+    4
+   ],
+   "texto": "Las devoluciones sin ticket se reembolsan exclusivamente en vale de tienda por el precio de venta vigente\nmás bajo del producto en los últimos treinta días. En ningún caso se reembolsa en efectivo ni a tarjeta\nbancaria."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "5.3",
+   "titulo": "Límites",
+   "titulo_padre": "Devoluciones sin ticket",
+   "paginas": [
+    4
+   ],
+   "texto": "Un mismo cliente, identificado por su identificación oficial, puede realizar como máximo tres devoluciones\nsin ticket en un periodo de doce meses, con un valor acumulado máximo de tres mil pesos. El sistema de\npunto de venta bloquea automáticamente la operación al exceder cualquiera de los dos límites; el bloqueo\nsolo puede liberarlo el Gerente de Tienda con justificación registrada."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "6",
+   "titulo": "Reembolsos por forma de pago",
+   "titulo_padre": "",
+   "paginas": [
+    4
+   ],
+   "texto": "El reembolso se realiza siempre por la misma forma de pago utilizada en la compra original. La siguiente\ntabla resume las reglas:\nForma de pago original Forma de reembolso Tiempo estimado de acreditación\nEfectivo Efectivo en caja de Servicio al Cliente Inmediato\nTarjeta de débito Reverso a la misma tarjeta 3 a 5 días hábiles, según banco\nemisor\nTarjeta de crédito Reverso a la misma tarjeta 1 a 2 ciclos de facturación, según\nbanco emisor\nVale de tienda o tarjeta de\nregalo\nNuevo vale de tienda Inmediato\nMonedero electrónico de\nlealtad\nAbono al mismo monedero Inmediato\nPago mixto (dos o más\nformas)\nSe reembolsa primero a tarjeta hasta el monto\npagado con ella; el resto en la forma correspondiente\nSegún cada forma\nPago en línea (pedido de\necommerce)\nReverso al medio de pago del pedido, gestionado por\nel área de Ecommerce\n5 a 10 días hábiles"
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "6.1",
+   "titulo": "Cliente sin la tarjeta original",
+   "titulo_padre": "Reembolsos por forma de pago",
+   "paginas": [
+    4
+   ],
+   "texto": "Si el cliente pagó con tarjeta y no la presenta al momento de la devolución, el reembolso se realiza en vale\nde tienda. No se realizan reembolsos en efectivo de compras pagadas con tarjeta bajo ninguna\ncircunstancia, ni reembolsos a una tarjeta distinta de la original."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "6.2",
+   "titulo": "Vale de tienda",
+   "titulo_padre": "Reembolsos por forma de pago",
+   "paginas": [
+    4
+   ],
+   "texto": "El vale se imprime en la caja de Servicio al Cliente, se entrega al cliente y se registra en el sistema con su\nnombre. En caso de extravío, el vale puede reponerse una sola vez presentando identificación oficial,\nsiempre que no haya sido canjeado."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "7",
+   "titulo": "Flujo de atención en tienda",
+   "titulo_padre": "",
+   "paginas": [
+    4,
+    5
+   ],
+   "texto": "1 El cliente acude al módulo de Servicio al Cliente con el producto y, en su caso, el ticket.\n2 El Ejecutivo de Servicio al Cliente verifica la identidad del producto (escaneo de código de barras) y\nlocaliza la transacción original en el sistema por número de ticket o, en pedidos en línea, por número de\npedido.\n3 Valida el plazo y los requisitos conforme a la tabla de la sección 3 y las excepciones de la sección 4.\n4 Determina si la operación requiere autorización adicional según la sección 9 y, en su caso, solicita la\nfirma electrónica del autorizador en la terminal.\n5 Ejecuta la devolución o el cambio en el sistema de punto de venta e imprime el comprobante para el\ncliente.\n6 Clasifica el destino del producto devuelto: reincorporación a piso de venta, devolución al proveedor, o\nmerma. El destino se registra en SIGMA con la causa \"Devolución de cliente\" cuando el producto no\npuede reincorporarse a la venta.\n7 Archiva el comprobante y el ticket original (o su referencia) en el legajo diario de devoluciones, que se\nconserva en tienda por noventa días y posteriormente se envía a archivo regional."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "7.1",
+   "titulo": "Tiempo de atención",
+   "titulo_padre": "Flujo de atención en tienda",
+   "paginas": [
+    5
+   ],
+   "texto": "El tiempo objetivo de atención de una devolución sencilla es de cinco minutos. Cuando se requiera\nautorización de un nivel superior que no esté presente en el módulo, el Ejecutivo informa al cliente el\ntiempo estimado de espera y ofrece atenderlo por teléfono si prefiere no esperar."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "8.1",
+   "titulo": "Señales de alerta",
+   "titulo_padre": "Prevención de fraude",
+   "paginas": [
+    5
+   ],
+   "texto": "El personal debe prestar atención a las siguientes señales, sin que ello implique una acusación al cliente:\n Devoluciones frecuentes del mismo cliente en distintas tiendas en periodos cortos.\n Productos cuyo empaque muestre indicios de haber sido resellado.\n Tickets con alteraciones visibles o cuyo folio no se encuentre en el sistema.\n Productos con etiqueta de precio de otra cadena.\n Devoluciones de alto valor en efectivo inmediatamente después de la compra, sin razón aparente.\n Diferencia entre el número de serie del producto y el registrado en la venta original (aplica a\nelectrónicos)."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "8.2",
+   "titulo": "Actuación",
+   "titulo_padre": "Prevención de fraude",
+   "paginas": [
+    5
+   ],
+   "texto": "Ante señales de alerta, el Ejecutivo solicita la presencia del Gerente de Servicio al Cliente o del Gerente en\nturno, quien decide si procede la devolución. Si se determina que no procede, se explica al cliente que la\noperación no puede realizarse conforme a este procedimiento; no se le retiene el producto ni el ticket, ni se\nle confronta. El caso se documenta en la bitácora de incidencias del módulo y, si hay indicios de delito, se\nnotifica al área de Prevención de Pérdidas conforme al protocolo corporativo."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "8.3",
+   "titulo": "Herramientas de control",
+   "titulo_padre": "Prevención de fraude",
+   "paginas": [
+    5
+   ],
+   "texto": "El sistema de punto de venta valida en línea la existencia del ticket y bloquea la devolución de artículos ya\ndevueltos con el mismo ticket. Las devoluciones sin ticket se vinculan a la identificación del cliente para\naplicar los límites de la sección 5.3. Prevención de Pérdidas revisa semanalmente el reporte de\ndevoluciones por tienda, por cajero y por cliente."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "9",
+   "titulo": "Flujo de autorización por monto",
+   "titulo_padre": "",
+   "paginas": [
+    6
+   ],
+   "texto": "Toda devolución o cambio requiere el nivel de autorización que corresponda al monto total de la operación,\nconforme a la siguiente tabla. Los montos se refieren al valor total reembolsado en una sola operación,\nindependientemente de la forma de pago.\nRango de monto\n(pesos)\nQuién autoriza Observaciones\nHasta 500.00 Ejecutivo de Servicio al Cliente Autorización directa en terminal.\nDe 500.01 a\n3,000.00\nSupervisor de Servicio al Cliente Firma electrónica en terminal.\nDe 3,000.01 a\n10,000.00\nGerente de Servicio al Cliente o Subgerente de\nTienda\nFirma electrónica y captura de motivo.\nDe 10,000.01 a\n30,000.00\nGerente de Tienda Firma electrónica, captura de motivo y copia de\nidentificación del cliente.\nMás de 30,000.00 Gerente de Tienda con visto bueno del Gerente\nRegional de Servicio al Cliente\nSe documenta por correo electrónico antes de\nejecutar la operación."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "9.1",
+   "titulo": "Excepciones que siempre requieren autorización del Gerente de Tienda",
+   "titulo_padre": "Flujo de autorización por monto",
+   "paginas": [
+    6
+   ],
+   "texto": "Independientemente del monto, requieren autorización del Gerente de Tienda o del Subgerente en turno:\n Devoluciones fuera de plazo por defecto de fabricación (sección 4.1).\n Liberación de bloqueos por límites de devoluciones sin ticket (sección 5.3).\n Devoluciones en las que se hayan identificado señales de alerta de fraude (sección 8).\n Devoluciones de producto de la categoría de electrodomésticos y electrónicos menores sin empaque\noriginal."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "10",
+   "titulo": "Registro, reportes y seguimiento",
+   "titulo_padre": "",
+   "paginas": [
+    6
+   ],
+   "texto": "El Gerente de Servicio al Cliente revisa diariamente el reporte de devoluciones del sistema de punto de\nventa y valida que cada operación tenga el nivel de autorización correcto. Mensualmente se reporta a la\nDirección de Servicio al Cliente el porcentaje de devoluciones sobre venta, las diez causas más frecuentes\ny los casos escalados por posible fraude. Los productos devueltos que se registran como merma se\nconsolidan en el indicador de merma conocida de la tienda conforme a la Política de mermas y caducidad\n(POL-OPS-014)."
+  },
+  {
+   "documento": "PRO-SAC-021",
+   "titulo_documento": "Procedimiento de devoluciones y cambios",
+   "version": "4.0",
+   "vigencia": "15 de junio de 2025",
+   "seccion": "11",
+   "titulo": "Control de cambios",
+   "titulo_padre": "",
+   "paginas": [
+    7
+   ],
+   "texto": "Versi\nón\nFecha Descripción del cambio Autorizó\n1.0 10 de marzo de\n2021\nEmisión inicial del procedimiento. Dirección de Servicio al Cliente\n2.0 1 de julio de\n2022\nSe agrega la sección de devoluciones sin ticket y los límites por\ncliente.\nDirección de Servicio al Cliente\n3.0 1 de agosto de\n2023\nSe incorpora la tabla de reembolsos por forma de pago y las\nreglas para pedidos de comercio electrónico.\nDirección de Servicio al Cliente\n3.1 15 de enero de\n2024\nSe actualizan los rangos de autorización por monto. Dirección de Servicio al Cliente\n4.0 15 de junio de\n2025\nSe homologan los plazos por tipo de producto en una sola tabla;\nse amplía la sección de prevención de fraude.\nDirección de Servicio al Cliente"
+  }
+ ]
+}

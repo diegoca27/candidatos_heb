@@ -1,0 +1,13 @@
+# Llaves y entorno local: nunca se suben
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Sistema
+.DS_Store
+Thumbs.db

@@ -1,0 +1,15 @@
+[server]
+# headless evita que Streamlit pida un correo en la terminal la primera vez.
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+# Paleta inspirada en H-E-B: rojo de marca sobre blanco, con grises neutros.
+# H-E-B no publica un código oficial; el rojo es una aproximación tomada del logo.
+[theme]
+base = "light"
+primaryColor = "#DC291E"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F4F4F4"
+textColor = "#2B2B2B"

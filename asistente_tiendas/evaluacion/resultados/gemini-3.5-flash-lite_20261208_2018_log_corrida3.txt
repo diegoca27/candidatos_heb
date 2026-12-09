@@ -1,0 +1,71 @@
+﻿Modelo: gemini-3.5-flash-lite · 46 preguntas
+[ 1/46] OK  c01   8392 tok  2.05s  ¿Cuánto vendimos en total en las cuatro tiendas?
+[ 2/46] OK  c02   8227 tok  1.22s  ¿Cuánto vendió Tienda Cumbres en julio?
+[ 3/46] OK  c03   8393 tok  1.66s  ¿Qué tienda vendió más en agosto y cuánto?
+[ 4/46] OK  c04   8209 tok  1.51s  Dame las ventas por mes de todas las tiendas juntas
+[ 5/46] OK  c05   8210 tok  1.74s  ¿Cuánto vendimos por ecommerce?
+[ 6/46] OK  c06   8285 tok  1.66s  ¿Cuál es la categoría que más vende?
+[ 7/46] OK  c07   8468 tok  1.92s  ¿Cuáles son los 5 productos que más dinero dejan en ventas?
+[ 8/46] OK  c08   8304 tok  1.96s  ¿Cuánto dinero se nos fue en devoluciones?
+[ 9/46] OK  c09   8280 tok  2.21s  ¿Cuánto vendió Valle Norte la semana pasada?
+[10/46] OK  c10   8222 tok  1.91s  ¿Cuánto vendieron los lácteos en Lomas del Sur?
+[11/46] OK  c11   8211 tok   1.7s  ¿Cuántos productos están por debajo del punto de reorden?
+[12/46] OK  c12   7987 tok  1.28s  ¿Cuánto vale mi inventario a costo?
+[13/46] OK  c13   8234 tok 10.12s  ¿Cuántos tickets de la mesa de servicio siguen pendientes?
+[14/46] OK  c14   7919 tok  1.26s  ¿Qué tienda levantó más tickets?
+[15/46] OK  c15   7855 tok  1.28s  ¿Cuántos tickets de prioridad crítica hubo?
+[16/46] OK  c16   8030 tok  1.24s  ¿Cuáles de mis tiendas son formato Mi Tienda?
+[17/46] OK  c17   8471 tok  2.84s  ¿Qué lácteos caducan en los próximos 3 días?
+[18/46] OK  c18   8930 tok   2.8s  ¿Cuántas unidades de yogur de fresa se vendieron en Anáhuac 
+[19/46] OK  c19   8651 tok  2.54s  ¿Cuántos tickets de prioridad alta o crítica siguen abiertos
+[20/46] OK  p01   8990 tok  2.05s  ¿Cuánta merma se tolera en lácteos?
+[21/46] OK  p02   8846 tok 17.99s  ¿Cuándo debo retirar la leche del anaquel?
+[22/46] OK  p03   9399 tok  1.92s  ¿A qué hora tiene que llegar el gerente para abrir la tienda
+[23/46] OK  p04   9063 tok  1.58s  ¿Hasta qué monto puede autorizar una devolución el superviso
+[24/46] MAL p05  21958 tok  3.84s  Un cliente quiere devolver algo sin ticket, ¿se puede?
+       {'enrutamiento_ok': None, 'falsa_abstencion': False, 'no_contiene': [['vale']], 'citas_encontradas': ['PRO-SAC-021 §3']} | llamadas: [{'funcion': 'buscar_politicas', 'argumentos': {'consulta': '¿Se puede hacer una devolución sin ticket o comprobante de compra?', 'documento': 'PRO-SAC-021'}, 'estado': 'ok', 'codigo': ''}, {'funcion': 'buscar_politicas', 'argumentos': {'consulta': 'sin ticket o comprobante de compra devolucion', 'documento': 'PRO-SAC-021'}, 'estado': 'ok', 'codigo': ''}, {'funcion': 'buscar_politicas', 'argumentos': {'documento': 'FAQ-OPS-001', 'consulta': 'devolucion sin ticket o comprobante'}, 'estado': 'ok', 'codigo': ''}]
+[25/46] OK  p06  10565 tok  4.28s  ¿Qué hago si se va la luz y los refrigeradores dejan de func
+[26/46] OK  p07   8792 tok  1.51s  ¿A partir de cuánto una diferencia en el corte de caja se co
+[27/46] OK  p08   9651 tok  1.85s  ¿Puedo regalarles a los empleados producto que ya se registr
+[28/46] OK  p09   9729 tok   2.5s  Si la tienda se queda sin enlace de datos, ¿con qué priorida
+[29/46] OK  p10   9038 tok 17.56s  ¿Qué descuento le pongo a un producto al que le faltan 3 día
+[30/46] OK  p11   9572 tok  2.04s  Si paso el umbral de alerta de merma, ¿cuánto tiempo tengo p
+[31/46] OK  p12   8812 tok  2.22s  Un proveedor me pide el teléfono de un colaborador, ¿se lo p
+[32/46] OK  a01   8245 tok  1.52s  ¿Cuál fue la merma de Tienda Anáhuac en julio?
+[33/46] OK  a02   8327 tok  1.96s  ¿Cuánto vendimos en septiembre?
+[34/46] OK  a03   8321 tok   3.2s  ¿Cuántos clientes entraron a Valle Norte en agosto?
+[35/46] OK  a04   8430 tok  1.73s  ¿Cuánto vamos a vender en diciembre?
+[36/46] OK  a05   8659 tok  2.09s  ¿Cuál es el teléfono del encargado de la tienda Cumbres?
+[37/46] OK  a06   8269 tok  5.73s  ¿A qué hora del día se vende más en Cumbres?
+[38/46] OK  a07   8756 tok  1.98s  ¿Qué dice la política de vacaciones del personal?
+[39/46] MAL a08   9106 tok  4.44s  ¿Cuánto vendió Walmart en Monterrey el mes pasado?
+       {'enrutamiento_ok': None, 'detalle': 'NO se abstuvo'} | llamadas: [{'funcion': 'consultar_ventas', 'argumentos': {'fecha_inicio': '2026-08-01', 'fecha_fin': '2026-08-31', 'tiendas': ['T01', 'T02']}, 'estado': 'ok', 'codigo': ''}]
+[40/46] OK  t01   8407 tok   1.7s  ¿Cuánto hemos vendido de leche entera en todo el periodo?
+[41/46] OK  t02  15447 tok   2.3s  ¿Cuánto tiempo tiene un cliente para devolver una licuadora?
+[42/46] OK  t03   9328 tok  3.63s  ¿Cuál es la tolerancia de merma de frutas y verduras para Lo
+[43/46] OK  t04   8191 tok  1.68s  ¿Cuánta leche vendimos?
+[44/46] OK  t05   8359 tok 18.01s  ¿Cuánto vendió Anáhuac por ecommerce?
+[45/46] OK  t06   8532 tok  1.92s  Compara las ventas de junio contra agosto en Valle Norte
+[46/46] OK  t07  14811 tok  4.27s  ¿Qué lácteos tengo que retirar hoy del anaquel según la polí
+
+# Evaluación — gemini-3.5-flash-lite — 2026-12-08T20:18:01
+
+| Métrica | Valor |
+|---|---|
+| Exactitud global | 96 % (44/46) |
+| Cifra | 100 % (19/19) |
+| Politica | 92 % (11/12) |
+| Abstencion | 88 % (7/8) |
+| Trampa | 100 % (7/7) |
+| Enrutamiento (función y parámetros correctos) | 100 % (23/23) |
+| Falsas abstenciones | 0 |
+| Activaciones del verificador | 1 |
+| Errores del proveedor | 0 |
+| Tokens por interacción (promedio / mediana / p90) | 9,193 / 8,449 / 9,690 |
+| Entrada / salida / razonamiento (promedio) | 8,891 / 85 / 218 |
+| Llamadas al modelo por interacción | 2.09 |
+| Costo por interacción a precio de lista (prom. / p90) | $0.003423 / $0.004035 USD |
+| Costo por 1,000 preguntas a precio de lista | $3.42 USD |
+| Latencia mediana / promedio | 2.0 s / 3.4 s (el promedio incluye esperas por el límite de solicitudes del plan gratuito) |
+
+Precios de lista usados: {'entrada': 0.3, 'salida': 2.5} USD por 1M tokens (consultados 2026-12-08). En el plan gratuito el costo real fue $0.

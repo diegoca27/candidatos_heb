@@ -1,0 +1,8 @@
+# Dependencias directas con versión fija. Probadas en Python 3.10 a 3.13 (Windows).
+# Lista exacta de todas las dependencias usadas en la prueba: requirements-lock.txt
+streamlit==1.65.0
+pandas==2.3.3
+google-genai==2.33.0
+pypdf==7.3.1
+python-dotenv==1.2.4
+pytest==9.2.0
