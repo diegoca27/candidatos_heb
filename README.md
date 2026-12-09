@@ -2,8 +2,6 @@
 
 Chat en español para una gerente que administra 4 tiendas. Responde sobre **ventas, inventario, catálogo y tickets de la mesa de servicio** con cifras calculadas a partir de los datos, y sobre **las 4 políticas internas** citando documento y sección. Cuando no tiene la información, lo dice.
 
-> Todos los datos y documentos son sintéticos (ejercicio de reclutamiento).
-
 ---
 
 ## Overview
@@ -31,7 +29,7 @@ Chat en español para una gerente que administra 4 tiendas. Responde sobre **ven
 ### 1. Descarga el proyecto
 
 ```bash
-git clone <url-del-repositorio>
+git clone https://github.com/diegoca27/candidatos_heb.git
 cd asistente_tiendas
 ```
 
