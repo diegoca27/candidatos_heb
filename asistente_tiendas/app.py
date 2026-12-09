@@ -162,8 +162,9 @@ if agente is None:
     st.markdown(
         "1. Entra a https://aistudio.google.com/apikey e inicia sesión con una cuenta de Google.\n"
         "2. Crea una llave (es gratuita, no pide tarjeta).\n"
-        "3. Copia `.env.example` como `.env` y pega la llave en `GEMINI_API_KEY=`.\n"
-        "4. Reinicia la app.")
+        "3. Abre el archivo `.env` de la carpeta del proyecto (si no existe, copia `.env.example` como `.env`) "
+        "y pega la llave después de `GEMINI_API_KEY=`, sin comillas.\n"
+        "4. Detén la app con Ctrl+C en la terminal y vuelve a correr `run.bat` (Windows) o `bash run.sh`.")
     st.stop()
 
 for m in st.session_state.mensajes:

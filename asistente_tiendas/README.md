@@ -2,8 +2,6 @@
 
 Chat en español para una gerente que administra 4 tiendas. Responde sobre **ventas, inventario, catálogo y tickets de la mesa de servicio** con cifras calculadas a partir de los datos, y sobre **las 4 políticas internas** citando documento y sección. Cuando no tiene la información, lo dice.
 
-> Todos los datos y documentos son sintéticos (ejercicio de reclutamiento).
-
 ---
 
 ## Overview
@@ -26,16 +24,16 @@ Chat en español para una gerente que administra 4 tiendas. Responde sobre **ven
 
 ## Cómo correrlo
 
-**Necesitas:** Python 3.10 a 3.13 ([python.org](https://www.python.org/downloads/); en Windows marca «Add python.exe to PATH»), conexión a internet y una cuenta de Google para la llave gratuita.
+**Necesitas:** Python 3.10 a 3.13 ([python.org](https://www.python.org/downloads/); en Windows marca «Add python.exe to PATH»), conexión a internet, unos 500 MB libres en disco para el entorno virtual y una cuenta de Google para la llave gratuita.
 
 ### 1. Descarga el proyecto
 
 ```bash
-git clone <url-del-repositorio>
-cd asistente_tiendas
+git clone https://github.com/diegoca27/candidatos_heb
+cd <carpeta-del-repositorio>
 ```
 
-También puedes descargar el ZIP desde GitHub (botón **Code → Download ZIP**) y descomprimirlo.
+También puedes descargar el ZIP desde GitHub (botón **Code → Download ZIP**), descomprimirlo y abrir la carpeta.
 
 ### 2. Consigue una llave gratuita de Gemini (2 min)
 
@@ -43,27 +41,29 @@ Entra a <https://aistudio.google.com/apikey>, inicia sesión con tu cuenta de Go
 
 ### 3. Arranca la app
 
-| Sistema | Comando |
+| Sistema | Cómo |
 |---|---|
-| Windows | Doble clic en `run.bat`, o en una terminal dentro de la carpeta: `run.bat` |
-| macOS / Linux | `bash run.sh` |
+| Windows | Doble clic en `run.bat`, o en una terminal (PowerShell o cmd) dentro de la carpeta: `.\run.bat` |
+| macOS / Linux | En una terminal dentro de la carpeta: `bash run.sh` |
 
 La primera vez el script:
 1. verifica que tengas Python 3.10 o superior;
 2. crea un entorno virtual en `.venv` (no toca tu Python del sistema);
 3. instala las dependencias de `requirements.txt` (1–3 min);
-4. crea el archivo `.env` a partir de `.env.example`;
-5. abre <http://localhost:8501> en el navegador.
+4. crea el archivo `.env` a partir de `.env.example` y te avisa que falta la llave;
+5. arranca la app y abre el navegador en <http://localhost:8501>. Si ese puerto está ocupado, Streamlit usa otro: entra a la dirección `Local URL` que muestra la terminal.
+
+Deja la terminal abierta mientras usas la app.
 
 ### 4. Pega la llave y vuelve a arrancar
 
-Abre `.env` con cualquier editor de texto y pega la llave después del `=`, sin comillas:
+Abre el archivo `.env` de la carpeta con cualquier editor de texto (en Windows puede aparecer como «.env», sin nombre antes del punto) y pega la llave después del `=`, sin comillas:
 
 ```
 GEMINI_API_KEY=tu_llave_aqui
 ```
 
-Detén la app con **Ctrl+C** en la terminal y vuelve a correr `run.bat` / `run.sh`. Las siguientes veces arranca en segundos.
+Detén la app con **Ctrl+C** en la terminal y vuelve a correr `.\run.bat` / `bash run.sh`. Las siguientes veces arranca en segundos.
 
 Sin llave la app abre igual y muestra estas mismas instrucciones.
 
@@ -74,22 +74,36 @@ Escribe en el cuadro de abajo o usa los botones de ejemplo que están arriba de 
 <details>
 <summary>Instalación manual (sin los scripts)</summary>
 
-```bash
-python -m venv .venv
-# Activar el entorno:  Windows: .venv\Scripts\activate    macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-cp .env.example .env        # Windows: copy .env.example .env   → pega la llave
-streamlit run app.py
+No hace falta activar el entorno: se llama directamente al Python de `.venv`.
+
+Windows (PowerShell o cmd):
+
 ```
+python -m venv .venv
+.venv\Scripts\python -m pip install -r requirements.txt
+copy .env.example .env
+.venv\Scripts\python -m streamlit run app.py
+```
+
+macOS / Linux:
+
+```bash
+python3 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+cp .env.example .env
+.venv/bin/python -m streamlit run app.py
+```
+
+Pega la llave en `.env` antes del último comando (o después, y reinicia).
 </details>
 
 ### Correr las pruebas y la evaluación
 
-Con el entorno creado (después del paso 3):
+Con el entorno creado (después del paso 3), en una terminal dentro de la carpeta:
 
-```bash
+```
 # Windows
-.venv\Scripts\python -m pytest                        # 153 pruebas, no necesitan llave (~10 s)
+.venv\Scripts\python -m pytest                        # 154 pruebas, no necesitan llave (~10 s)
 .venv\Scripts\python evaluacion\correr_eval.py        # 54 preguntas, necesita llave (~7 min)
 
 # macOS / Linux
@@ -97,7 +111,7 @@ Con el entorno creado (después del paso 3):
 .venv/bin/python evaluacion/correr_eval.py
 ```
 
-El reporte de la evaluación queda en `evaluacion/resultados/`. Si algo falla, revisa [Problemas comunes](#problemas-comunes).
+El reporte de la evaluación queda en `evaluacion/resultados/`.
 
 ---
 
@@ -134,15 +148,6 @@ Cada respuesta muestra la fuente (archivo, filtros, filas usadas, fórmula), avi
 
 Las políticas sí se le muestran al modelo (solo las secciones encontradas) para que redacte la respuesta y la cite. El verificador revisa que **cada número** de su respuesta aparezca en esas secciones y que **cada cita** `[CÓDIGO §x]` corresponda a una sección que realmente se recuperó. Si falla, se le pide una corrección. Si vuelve a fallar, se muestra el texto original de la sección en lugar de la paráfrasis.
 
-### Para evitar datos inventados
-- Ventas de septiembre, merma real, clientes, ventas por hora, datos personales o pronósticos: responde que no los tiene y explica qué sí puede responder.
-- Si el periodo pedido excede la cobertura, recorta al periodo con datos y lo avisa.
-- Si el nombre de producto es ambiguo («leche» coincide con 7 productos), muestra las opciones en vez de elegir uno.
-- **Ecommerce** solo existe en T01 y T02 (Supermercado). Si se pide para T03 o T04, responde que esas tiendas no tienen ese canal.
-- **Leche entera** cambió de SKU el 15 de julio (SKU-1001 → SKU-1121). El sistema une ambos y lo avisa.
-- **Contradicciones entre documentos:** la FAQ dice 15 días para devolver una licuadora y el procedimiento PRO-SAC-021 dice 30 días naturales. El sistema lo señala y aplica el normativo, como indica la propia FAQ.
-- **Alcance de la política de mermas:** POL-OPS-014 dice aplicar a formato supermercado, y T03 y T04 son «Mi Tienda». El sistema lo advierte.
-
 ### Integridad de los datos
 - `datos/` y `politicas/` son copias byte a byte del paquete original. `datos_manifest.json` guarda su SHA-256 y su número de filas.
 - Al arrancar se valida:
@@ -167,7 +172,7 @@ Las políticas sí se le muestran al modelo (solo las secciones encontradas) par
   python -m pytest
   ```
 
-  Son 153 pruebas, entre ellas:
+  Son 154 pruebas, entre ellas:
   - carga y detección de archivos alterados, filas faltantes, valores no numéricos y duplicados;
   - conciliación: toda agrupación suma el total;
   - casos trampa;
@@ -193,8 +198,6 @@ Las políticas sí se le muestran al modelo (solo las secciones encontradas) par
   - costo y latencia.
 
   Los resultados quedan en `evaluacion/resultados/`.
-
-Los resultados y el costo por interacción están en [`plantilla_decisiones.md`](plantilla_decisiones.md).
 
 ---
 

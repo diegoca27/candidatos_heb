@@ -22,14 +22,26 @@ echo Instalando dependencias (la primera vez tarda 1-3 minutos)...
 ".venv\Scripts\python.exe" -m pip install --disable-pip-version-check -q -r requirements.txt || goto :error
 
 if not exist ".env" (
-  copy ".env.example" ".env" >nul
-  echo.
-  echo *** Se creo el archivo .env: abre .env y pega tu llave en GEMINI_API_KEY= ***
-  echo     (llave gratuita: https://aistudio.google.com/apikey^)
-  echo.
+  if exist ".env.example" (
+    copy ".env.example" ".env" >nul
+  ) else (
+    > ".env" echo GEMINI_API_KEY=
+  )
+)
+if not exist ".env" (
+  echo No pude crear el archivo .env. Crealo a mano con la linea: GEMINI_API_KEY=tu_llave
+) else (
+  findstr /r /c:"^GEMINI_API_KEY=..*" ".env" >nul || (
+    echo.
+    echo *** Abre el archivo .env y pega tu llave despues de GEMINI_API_KEY= ***
+    echo     Llave gratuita: https://aistudio.google.com/apikey
+    echo     Luego deten la app con Ctrl+C y vuelve a correr run.bat
+    echo.
+  )
 )
 
 echo Abriendo http://localhost:8501 ... (Ctrl+C para detener)
+echo Si el navegador no abre la app, entra a la direccion "Local URL" que aparece abajo.
 start "" cmd /c "timeout /t 5 >nul & start http://localhost:8501"
 ".venv\Scripts\python.exe" -m streamlit run app.py
 goto :eof

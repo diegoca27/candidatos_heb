@@ -23,13 +23,17 @@ echo "Instalando dependencias (la primera vez tarda 1-3 minutos)..."
 .venv/bin/python -m pip install --disable-pip-version-check -q -r requirements.txt
 
 if [ ! -f ".env" ]; then
-  cp .env.example .env
+  if [ -f ".env.example" ]; then cp .env.example .env; else echo "GEMINI_API_KEY=" > .env; fi
+fi
+if ! grep -Eq '^GEMINI_API_KEY=.+' .env; then
   echo ""
-  echo "*** Se creó el archivo .env: ábrelo y pega tu llave en GEMINI_API_KEY= ***"
-  echo "    (llave gratuita: https://aistudio.google.com/apikey)"
+  echo "*** Abre el archivo .env y pega tu llave después de GEMINI_API_KEY= ***"
+  echo "    Llave gratuita: https://aistudio.google.com/apikey"
+  echo "    Luego detén la app con Ctrl+C y vuelve a correr: bash run.sh"
   echo ""
 fi
 
 echo "Abriendo http://localhost:8501 ... (Ctrl+C para detener)"
+echo "Si el navegador no abre la app, entra a la dirección \"Local URL\" que aparece abajo."
 ( sleep 5; .venv/bin/python -m webbrowser http://localhost:8501 >/dev/null 2>&1 || true ) &
 .venv/bin/python -m streamlit run app.py

@@ -5,3 +5,8 @@ politicas/** -text
 *.csv -text
 datos_manifest.json -text
 politicas_index.json -text
+
+# Scripts de arranque: el .bat siempre con CRLF (cmd falla con LF en etiquetas/goto, p. ej. si se
+# descarga el ZIP de GitHub) y el .sh siempre con LF (bash falla con CRLF en macOS/Linux).
+*.bat text eol=crlf
+*.sh text eol=lf
